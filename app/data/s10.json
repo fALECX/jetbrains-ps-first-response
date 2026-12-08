@@ -1,0 +1,235 @@
+{
+ "subject": "Re: AI agent for WhatsApp support and meeting booking",
+ "body": "Hi Alex,\n\nThank you for reaching out to JetBrains Professional Services and for explaining what you want to build at Bookly. We aren't able to take this on for free or for equity, including as a case study, but a paid engagement is a possible route.\n\nThe closest fit is AI Agents & Agentic Workflows. We can either build the agent (Custom Development) or guide your team while you build it (Expert Guidance), using Koog or a framework of your choice. Customer support agents are one of the use cases we describe, and guidance may suit you if you want to keep the know-how in your three-person team:\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\nPricing follows scoping. Since the agent would talk to your customers, it would most likely involve personal data. We can handle such data once the Ordering Document and a data processing agreement allow it; otherwise it needs to be anonymized.\n\nOn the budget side, eligible startups up to five years old can get 50% off JetBrains licenses (licenses only, not services):\nhttps://www.jetbrains.com/store/startups/\n\nIf you'd like to explore the paid route, you can book a free discovery call with our specialists to discuss scope and whether to build or guide: [booking link]\n\nIt would help to know:\n\n1. Would you want us to build the agent, or to guide your team?\n2. What customer data would the agent handle, and where may the models run?\n\nIf you reply with these, our specialists can check what a suitable scope looks like.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: Not PS (F4), with a possible paid PS need\nServices: D1, C2\nFlags:\n- K12: asks for free or equity work. No such model is published (inferred as not offered).\n- K8/R11: a WhatsApp agent will likely process customer personal data, so a DPA would be needed.\n- K6: they use IntelliJ IDEA Community Edition. No published prerequisite makes this a blocker for D1/C2.\n\nConfirm before sending:\n- [booking link]\n- That PS has no free or equity exception for this case\n- Bookly's eligibility for the startup discount (company age and other program terms)\n- WhatsApp and booking-tool integration feasibility (not published, not claimed in the draft)\n\nDate used: 2026-12-08",
+ "type": "Not PS (F4), with a possible paid PS need",
+ "claims": [
+  {
+   "text": "We aren't able to take this on for free or for equity, including as a case study",
+   "ref": "F4",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog infers that free or equity work is not offered because no such model is published.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "but a paid engagement is a possible route.",
+   "ref": "F4",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Offering a paid engagement to this startup is a judgment that still depends on scoping.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The closest fit is AI Agents & Agentic Workflows.",
+   "ref": "D1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Matching the request to this service is a judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We can either build the agent (Custom Development) or guide your team while you build it (Expert Guidance), using Koog or a framework of your choice.",
+   "ref": "D1",
+   "tag": "P",
+   "source": "S10",
+   "source_quote": "implement predictable, fault-tolerant agentic workflows using Koog or framework of your choice",
+   "why": "The service page publishes both the Custom Development and Expert Guidance options and the choice of framework.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Customer support agents are one of the use cases we describe",
+   "ref": "D1",
+   "tag": "P",
+   "source": "S10",
+   "source_quote": "Customer Support Agents\nProvides instant, accurate product consultation and troubleshooting",
+   "why": "Customer Support Agents is listed under the sample use cases.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "and guidance may suit you if you want to keep the know-how in your three-person team:",
+   "ref": "C2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a tentative recommendation about which option fits the team.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-dev-ai-agents",
+   "ref": "D1",
+   "tag": "P",
+   "source": "S10",
+   "source_quote": "AI Agents and Agentic Workflows Development\nOperationalize AI from Prototype to Production.",
+   "why": "The link is the published page for this service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Pricing follows scoping.",
+   "ref": "2.1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog says a quote follows scoping, but the service page only asks customers to get in touch for pricing.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Since the agent would talk to your customers, it would most likely involve personal data.",
+   "ref": "R11",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The presence of personal data is inferred from the use case.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We can handle such data once the Ordering Document and a data processing agreement allow it",
+   "ref": "R11",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The Terms restrict when the customer may provide personal data, and the draft turns this into a statement of what JetBrains can do.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "otherwise it needs to be anonymized.",
+   "ref": "2.5",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "ensuring that any Customer Material provided to JetBrains is anonymized or does not contain personal data",
+   "why": "The Terms require material provided to JetBrains to be anonymized or free of personal data unless processing is agreed.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "eligible startups up to five years old can get 50% off JetBrains licenses",
+   "ref": "F4",
+   "tag": "P",
+   "source": "S12",
+   "source_quote": "a 50% discount on purchases of up to 10 IDE or APP subscriptions and up to 10 paid team or learning tool subscriptions",
+   "why": "The discount and five-year age criterion are published, though the draft omits the subscription caps.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "(licenses only, not services)",
+   "ref": "K12",
+   "tag": "P",
+   "source": "S12",
+   "source_quote": "The discount is only for startups established within the last five years, and it can only be applied to commercial licenses.",
+   "why": "The source limits the discount to commercial licenses.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "https://www.jetbrains.com/store/startups/",
+   "ref": "F4",
+   "tag": "P",
+   "source": "S12",
+   "source_quote": "The Startup Program is designed for eligible startups to directly receive a discount on licenses.",
+   "why": "The link is the published startup program page.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "If you'd like to explore the paid route, you can book a free discovery call with our specialists to discuss scope and whether to build or guide: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "The free discovery call is assignment policy, and the booking link is still a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "If you reply with these, our specialists can check what a suitable scope looks like.",
+   "ref": "2.6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This describes an expected next step that is not published.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "small startup (3 people, pre-seed)",
+   "ref": "F4",
+   "why": "It led to the startup license discount and the suggestion that guidance may suit a three-person team."
+  },
+  {
+   "text": "build an AI agent",
+   "ref": "D1",
+   "why": "It led to matching the request with AI Agents & Agentic Workflows."
+  },
+  {
+   "text": "answers our customers on WhatsApp",
+   "ref": "R11",
+   "why": "Customer conversations led to the personal data note and the question about data."
+  },
+  {
+   "text": "Budget is tight right now.",
+   "ref": "K12",
+   "why": "It led to mentioning the license-only startup discount."
+  },
+  {
+   "text": "Could you do it for free or for equity?",
+   "ref": "F4",
+   "why": "It led to declining free or equity work."
+  },
+  {
+   "text": "It would be a great case study for you",
+   "ref": "F4",
+   "why": "It led to stating that a case study does not change the answer."
+  }
+ ],
+ "raw": "Subject: Re: AI agent for WhatsApp support and meeting booking\n\nHi Alex,\n\nThank you for reaching out to JetBrains Professional Services and for explaining what you want to build at Bookly. We aren't able to take this on for free or for equity, including as a case study, but a paid engagement is a possible route.\n\nThe closest fit is AI Agents & Agentic Workflows. We can either build the agent (Custom Development) or guide your team while you build it (Expert Guidance), using Koog or a framework of your choice. Customer support agents are one of the use cases we describe, and guidance may suit you if you want to keep the know-how in your three-person team:\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\nPricing follows scoping. Since the agent would talk to your customers, it would most likely involve personal data. We can handle such data once the Ordering Document and a data processing agreement allow it; otherwise it needs to be anonymized.\n\nOn the budget side, eligible startups up to five years old can get 50% off JetBrains licenses (licenses only, not services):\nhttps://www.jetbrains.com/store/startups/\n\nIf you'd like to explore the paid route, you can book a free discovery call with our specialists to discuss scope and whether to build or guide: [booking link]\n\nIt would help to know:\n\n1. Would you want us to build the agent, or to guide your team?\n2. What customer data would the agent handle, and where may the models run?\n\nIf you reply with these, our specialists can check what a suitable scope looks like.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F4), with a possible paid PS need\nServices: D1, C2\nFlags:\n- K12: asks for free or equity work. No such model is published (inferred as not offered).\n- K8/R11: a WhatsApp agent will likely process customer personal data, so a DPA would be needed.\n- K6: they use IntelliJ IDEA Community Edition. No published prerequisite makes this a blocker for D1/C2.\n\nConfirm before sending:\n- [booking link]\n- That PS has no free or equity exception for this case\n- Bookly's eligibility for the startup discount (company age and other program terms)\n- WhatsApp and booking-tool integration feasibility (not published, not claimed in the draft)\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: AI agent for WhatsApp support and meeting booking\n\nHi Alex,\n\nThank you for reaching out to JetBrains Professional Services and for explaining what you want to build at Bookly. We aren't able to take this on for free or for equity, including as a case study.\n\nIf a paid engagement becomes an option, the closest fit is AI Agents & Agentic Workflows. We can either build the agent (Custom Development) or guide your team while you build it (Expert Guidance), using Koog or a framework of your choice. Customer support agents are one of the use cases we describe, and guidance may suit you if you want to keep the know-how in your three-person team:\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\nPricing follows scoping. Since the agent would talk to your customers, also plan for personal data: if we need to handle any, we first need a data processing agreement.\n\nOn the budget side, eligible startups up to five years old can get 50% off JetBrains licenses (licenses only, not services):\nhttps://www.jetbrains.com/store/startups/\n\nIf you'd like to explore the paid route, you can book a free discovery call with our specialists to discuss scope and whether to build or guide: [booking link]\n\nIt would help to know:\n\n1. Would you want us to build the agent, or to guide your team?\n2. What customer data would the agent handle, and where may the models run?\n\nIf you reply with these, our specialists can check what a suitable scope looks like.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F4), with a possible paid PS need\nServices: D1, C2\nFlags:\n- K12: asks for free or equity work. No such model is published (inferred as not offered).\n- K8/R11: a WhatsApp agent will likely process customer personal data, so a DPA would be needed.\n- K6: they use IntelliJ IDEA Community Edition. No published prerequisite makes this a blocker for D1/C2.\n\nConfirm before sending:\n- [booking link]\n- That PS has no free or equity exception for this case\n- Bookly's eligibility for the startup discount (company age and other program terms)\n- WhatsApp and booking-tool integration feasibility (not published, not claimed in the draft)\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "We aren't able to take this on for free or for equity, including as a case study.\n\nIf a paid engagement becomes an option, the closest fit is AI Agents & Agentic Workflows.",
+    "after": "We aren't able to take this on for free or for equity, including as a case study, but a paid engagement is a possible route.\n\nThe closest fit is AI Agents & Agentic Workflows.",
+    "reason": "The tone rule for bad news asks to pair the limit with what is still possible."
+   },
+   {
+    "before": "Since the agent would talk to your customers, also plan for personal data: if we need to handle any, we first need a data processing agreement.",
+    "after": "Since the agent would talk to your customers, it would most likely involve personal data. We can handle such data once the Ordering Document and a data processing agreement allow it; otherwise it needs to be anonymized.",
+    "reason": "This reads as context rather than a warning and states the full published condition."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s10",
+  "created": "2026-12-08T13:45:32",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 86,
+  "review_changes": 2,
+  "claims": {
+   "verified": 7,
+   "policy": 1,
+   "judgment": 8,
+   "confirm": 0,
+   "unverified": 0
+  }
+ }
+}

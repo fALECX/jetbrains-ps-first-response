@@ -1,0 +1,165 @@
+{
+ "subject": "Re: TeamCity server move and upgrade, on site in Vienna",
+ "body": "Hello Elena,\n\nThank you for reaching out to JetBrains Professional Services about your TeamCity move.\n\nWe can help with your server move and upgrade, and our specialists will confirm whether an engineer can do this on site in Vienna.\n\nThe matching service is TeamCity Deployment & Migration, which covers setup, server moves, and upgrades. For your installation with about 40 agents, the hands-on option is the closest to what you describe:\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nIf an on-site visit is not possible, there is also an advisory option: your team does the work with our guidance, which does not require external access to your systems.\n\nTo prepare a proposal, we need a few details:\n\n1. Which TeamCity version do you run today, and on which operating system and database?\n2. Roughly how many build configurations and plugins do you have?\n3. When would you like to do the move, and does the cut-over need to happen at night or on a weekend?\n4. Does your policy allow an external engineer to work hands-on in the environment when on site?\n5. Are there security or onboarding steps for visitors that we should plan for?\n\nWe are also happy to arrange a free discovery call with our specialists to discuss scope, on-site options, and timing: [booking link]\n\nOnce we have your answers, our specialists will confirm the delivery options and prepare the next step toward a proposal.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS\nServices: M1 (C3 as fallback)\nFlags:\n- K4/R10: on-site is not published for TeamCity. Confirm before promising anything.\n- R4: remote access is forbidden. The fallback is advisory, with the customer's team doing the work.\n- K14: a night or weekend cut-over is billed at 1.5× standard rates.\n- K17: she asked for a proposal, so the call is offered as an option, not a condition.\n- K1: no target date given, and the project lead time is not published.\n- K6: check that her TeamCity license covers the latest version (not covered by the catalog).\n\nConfirm before sending:\n- On-site availability in Vienna, plus travel costs and lead time\n- That the hands-on tier can be delivered on site\n- [booking link]\n\nDate used: 2026-12-08",
+ "type": "PS",
+ "claims": [
+  {
+   "text": "We can help with your server move and upgrade",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog lists server moves and upgrades as a fit, but the S8 snapshot mentions deploying, configuring and migrating to TeamCity, not server moves or upgrades.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "our specialists will confirm whether an engineer can do this on site in Vienna.",
+   "ref": "R10",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "On-site delivery is not stated for TeamCity, so it remains an open item.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "The matching service is TeamCity Deployment & Migration, which covers setup, server moves, and upgrades.",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The service exists, but its coverage of server moves and upgrades goes beyond the wording of the S8 snapshot.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "For your installation with about 40 agents, the hands-on option is the closest to what you describe:",
+   "ref": "R10",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Choosing the hands-on tier for this request is a judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps/menu/ps-dep-tc/",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "Our Professional Services team offers expert support to help you deploy, configure, and migrate to TeamCity with confidence.",
+   "why": "This is the published page for the TeamCity Deployment and Migration service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "If an on-site visit is not possible, there is also an advisory option: your team does the work with our guidance",
+   "ref": "R4",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "S8 lists a Hands-Off tier and S2 says the team retains full control, but offering it as a fallback in which the customer's team does all the work is an interpretation.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "which does not require external access to your systems.",
+   "ref": "2.5",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "facilitating compliance without requiring external access to your systems.",
+   "why": "S8 states that its guidance works without requiring external access.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "To prepare a proposal, we need a few details:",
+   "ref": "2.6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Needing these details before a proposal is a process judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We are also happy to arrange a free discovery call with our specialists to discuss scope, on-site options, and timing: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Assignment policy requires offering a free discovery call, and the link is correctly left as a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "Once we have your answers, our specialists will confirm the delivery options and prepare the next step toward a proposal.",
+   "ref": "R10",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Delivery options are still open and depend on specialist confirmation.",
+   "status": "confirm",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "move our TeamCity On-Premises installation (about 40 agents) to new servers in our own data center",
+   "ref": "M1",
+   "why": "A TeamCity server move led to the Deployment & Migration service."
+  },
+  {
+   "text": "upgrade it to the latest version",
+   "ref": "M1",
+   "why": "The upgrade is part of the work matched to the TeamCity service."
+  },
+  {
+   "text": "Our security policy does not allow remote access to this environment",
+   "ref": "R4",
+   "why": "This led to the advisory fallback and the question about hands-on access."
+  },
+  {
+   "text": "the work would need to be done on site at our office in Vienna",
+   "ref": "K4",
+   "why": "The on-site requirement led to leaving on-site availability to be confirmed."
+  },
+  {
+   "text": "Could you send us a proposal for an engineer to come to us for this?",
+   "ref": "R10",
+   "why": "A request for on-site hands-on work led to the hands-on option and the scoping questions."
+  }
+ ],
+ "raw": "Subject: Re: TeamCity server move and upgrade, on site in Vienna\n\nHello Elena,\n\nThank you for reaching out to JetBrains Professional Services about your TeamCity move.\n\nWe can help with your server move and upgrade, and our specialists will confirm whether an engineer can do this on site in Vienna.\n\nThe matching service is TeamCity Deployment & Migration, which covers setup, server moves, and upgrades. For your installation with about 40 agents, the hands-on option is the closest to what you describe:\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nIf an on-site visit is not possible, there is also an advisory option: your team does the work with our guidance, which does not require external access to your systems.\n\nTo prepare a proposal, we need a few details:\n\n1. Which TeamCity version do you run today, and on which operating system and database?\n2. Roughly how many build configurations and plugins do you have?\n3. When would you like to do the move, and does the cut-over need to happen at night or on a weekend?\n4. Does your policy allow an external engineer to work hands-on in the environment when on site?\n5. Are there security or onboarding steps for visitors that we should plan for?\n\nWe are also happy to arrange a free discovery call with our specialists to discuss scope, on-site options, and timing: [booking link]\n\nOnce we have your answers, our specialists will confirm the delivery options and prepare the next step toward a proposal.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: M1 (C3 as fallback)\nFlags:\n- K4/R10: on-site is not published for TeamCity. Confirm before promising anything.\n- R4: remote access is forbidden. The fallback is advisory, with the customer's team doing the work.\n- K14: a night or weekend cut-over is billed at 1.5× standard rates.\n- K17: she asked for a proposal, so the call is offered as an option, not a condition.\n- K1: no target date given, and the project lead time is not published.\n- K6: check that her TeamCity license covers the latest version (not covered by the catalog).\n\nConfirm before sending:\n- On-site availability in Vienna, plus travel costs and lead time\n- That the hands-on tier can be delivered on site\n- [booking link]\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: TeamCity server move and upgrade, on site in Vienna\n\nHello Elena,\n\nThank you for reaching out to JetBrains Professional Services about your TeamCity move.\n\nWe can help with your server move and upgrade, and our specialists will confirm whether an engineer can do this on site in Vienna.\n\nThe matching service is TeamCity Deployment & Migration, which covers setup, server moves, and upgrades. For your installation with about 40 agents, the hands-on option is the closest to what you describe:\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nIf an on-site visit is not possible, the advisory option fits your security policy too: your team does the work with our guidance, without external access to your systems.\n\nTo prepare a proposal, we need a few details:\n\n1. Which TeamCity version do you run today, and on which operating system and database?\n2. Roughly how many build configurations and plugins do you have?\n3. When would you like to do the move, and does the cut-over need to happen at night or on a weekend?\n4. Does your policy allow an external engineer to work hands-on in the environment when on site?\n5. Are there security or onboarding steps for visitors that we should plan for?\n\nWe are also happy to arrange a free discovery call with our specialists to discuss scope, on-site options, and timing: [booking link]\n\nOnce we have your answers, our specialists will confirm the delivery options and prepare the next step toward a proposal.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: M1 (C3 as fallback)\nFlags:\n- K4/R10: on-site is not published for TeamCity. Confirm before promising anything.\n- R4: remote access is forbidden. The fallback is advisory, with the customer's team doing the work.\n- K14: a night or weekend cut-over is billed at 1.5× standard rates.\n- K17: she asked for a proposal, so the call is offered as an option, not a condition.\n- K1: no target date given, and the project lead time is not published.\n- K6: check that her TeamCity license covers the latest version (not covered by the catalog).\n\nConfirm before sending:\n- On-site availability in Vienna, plus travel costs and lead time\n- That the hands-on tier can be delivered on site\n- [booking link]\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "If an on-site visit is not possible, the advisory option fits your security policy too: your team does the work with our guidance, without external access to your systems.",
+    "after": "If an on-site visit is not possible, there is also an advisory option: your team does the work with our guidance, which does not require external access to your systems.",
+    "reason": "The claim that a service fits the customer's security policy is unverified and not allowed, so only the published fact about external access remains."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s8",
+  "created": "2026-12-08T13:44:06",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 60,
+  "review_changes": 1,
+  "claims": {
+   "verified": 2,
+   "policy": 1,
+   "judgment": 5,
+   "confirm": 2,
+   "unverified": 0
+  }
+ }
+}

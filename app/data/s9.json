@@ -1,0 +1,225 @@
+{
+ "subject": "Re: Moving to TeamCity Cloud",
+ "body": "Hi Jonas,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your setup. Yes, we offer hands-on help with moving from TeamCity On-Premises to TeamCity Cloud.\n\nThe service is TeamCity Deployment & Migration, which covers re-creating your existing setup, transferring data, and adjusting configuration. Its hands-on tier fits your move of around 300 build configurations. Our specialists will confirm the scope for setting up your cloud agents.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points that are useful for planning:\n\n1. Build artifacts and build logs are not imported into TeamCity Cloud. Build IDs also change, so existing build URLs stop working. We can plan for this together during scoping.\n2. The import has a size limit of about 1.5 GB, and history can be excluded to fit. Our specialists will confirm how much of your build history can move.\n3. We will check scheduling against your end of Q2 target as part of scoping.\n\nTo prepare, could you tell us:\n\n1. Which build history do you need to keep, and for how far back?\n2. How large is your current data without artifacts and logs, if you know?\n3. Which operating systems do your 20 agents run, and do any need to stay on your own infrastructure?\n4. Which plugins and external integrations do your builds depend on?\n5. Can our specialists have remote access to your systems, and are there any freeze periods to avoid?\n\nIf it helps, we can also set up a free discovery call to go through history, agents, and the migration plan: [booking link]\n\nAfter your reply, our specialists will review your setup and propose a scope and quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS\nServices: M1 (TeamCity Deployment & Migration, hands-on)\nFlags:\n- K1: \"End of Q2\" read as 2027-06-30 (calendar year), about 29 weeks out. Project lead time is not published. Check their fiscal calendar and capacity.\n- K1/K2: Quotes are valid 45 business days. Their procurement time is unknown.\n- History: Customer expects build history to move. Sources conflict (older support articles say no historical data migrates). Resolve before quoting.\n- K6: Confirm TeamCity Cloud subscription status on the call.\n- R4: Remote access policy is unknown (asked).\n- K14: A weekend or after-hours cut-over is billed at 1.5x rates. Raise during scoping if relevant.\nConfirm before sending:\n- [booking link]\n- Cloud agent setup is within M1 scope\n- How much build history can transfer\n- Whether version 2025.07 needs an upgrade or other preparation before import (not covered in the catalog)\nDate used: 2026-12-08",
+ "type": "PS",
+ "claims": [
+  {
+   "text": "Yes, we offer hands-on help with moving from TeamCity On-Premises to TeamCity Cloud.",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The service pages offer hands-on migration to TeamCity but do not name On-Premises to Cloud, so applying it to this move is an inference supported by the M1 card.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The service is TeamCity Deployment & Migration, which covers re-creating your existing setup",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "We’ll help you re-create your existing setup and unlock powerful new features in TeamCity.",
+   "why": "The TeamCity service page states that the service helps re-create the existing setup.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "transferring data, and adjusting configuration.",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S2",
+   "source_quote": "Get hands-on assistance for transferring data, adjusting configurations, and ensuring a smooth transition to your new setup.",
+   "why": "The service menu lists data transfer and configuration adjustment under TeamCity Deployment & Migration.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Its hands-on tier fits your move of around 300 build configurations.",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "A Hands-On tier is published, but nothing states what size of installation it fits.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Our specialists will confirm the scope for setting up your cloud agents.",
+   "ref": "M1",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Cloud agent setup is not published as part of the service scope and is left open.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps/menu/ps-dep-tc/",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "Whether you're just getting started with TeamCity or planning to migrate to it, you're in the right place.",
+   "why": "This is the published URL of the TeamCity Deployment and Migration page and is listed as source S8.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Build artifacts and build logs are not imported into TeamCity Cloud.",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S15",
+   "source_quote": "Some data, such as build artifacts and build logs, cannot be imported to a new server.",
+   "why": "The migration guide states this limitation directly.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Build IDs also change, so existing build URLs stop working.",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The M1 card states this and cites S15, but the S15 snapshot does not contain it, so it needs verification against the linked list of transfer implications.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We can plan for this together during scoping.",
+   "ref": "M1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Handling these limitations during scoping is a proposed process step, not a published one.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The import has a size limit of about 1.5 GB, and history can be excluded to fit.",
+   "ref": "M1",
+   "tag": "P",
+   "source": "S15",
+   "source_quote": "TeamCity Cloud will allow importing files up to \\~1.5 GB. If your backup file exceeds this limit, consider excluding the build history from its scope.",
+   "why": "The guide states both the size limit and the option to exclude history, although its following sentence is ambiguous about whether build history still transfers.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Our specialists will confirm how much of your build history can move.",
+   "ref": "M1",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog says to treat history transfer as to be confirmed.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "We will check scheduling against your end of Q2 target as part of scoping.",
+   "ref": "K1",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "No lead time is published for deployment work, so the schedule remains open and no date is promised.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "If it helps, we can also set up a free discovery call to go through history, agents, and the migration plan: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Offering a free discovery call is team policy, and the link is correctly left as a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "After your reply, our specialists will review your setup and propose a scope and quote.",
+   "ref": "2.1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog says a quote follows scoping, but this specific sequence after the customer's reply is not published.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "We run TeamCity On-Premises 2025.07",
+   "ref": "M1",
+   "why": "It identifies the migration source and matches the request to TeamCity Deployment & Migration."
+  },
+  {
+   "text": "around 300 build configurations and 20 agents",
+   "ref": "M1",
+   "why": "It drove the statement about the hands-on tier and the question about agent operating systems and hosting."
+  },
+  {
+   "text": "We’ve decided to move to TeamCity Cloud so we no longer have to maintain the server ourselves.",
+   "ref": "M1",
+   "why": "The platform decision is made, so the draft proposes a migration and raises the Cloud import limits."
+  },
+  {
+   "text": "We’d like hands-on help with the migration",
+   "ref": "M1",
+   "why": "It selects the hands-on deployment service over the advisory tier."
+  },
+  {
+   "text": "including moving our build history",
+   "ref": "M1",
+   "why": "It led to the import limitations and the questions about history and data size."
+  },
+  {
+   "text": "setting up cloud agents",
+   "ref": "M1",
+   "why": "It led to the open item on agent setup scope and the question about agents."
+  },
+  {
+   "text": "Our target is to finish before the end of Q2.",
+   "ref": "K1",
+   "why": "It led to the scheduling check without a promised date and the question about freeze periods."
+  },
+  {
+   "text": "Could you share the next steps?",
+   "ref": "2.6",
+   "why": "It led to the preparation questions, the discovery call offer and the scope and quote step."
+  }
+ ],
+ "raw": "```text\nSubject: Re: Moving to TeamCity Cloud\n\nHi Jonas,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your setup. Yes, we offer hands-on help with moving from TeamCity On-Premises to TeamCity Cloud.\n\nThe service is TeamCity Deployment & Migration, which covers re-creating your existing setup, transferring data, and adjusting configuration. Its hands-on tier fits your move of around 300 build configurations. Our specialists will confirm the scope for setting up your cloud agents.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points that are useful for planning:\n\n1. Build artifacts and build logs are not imported into TeamCity Cloud. Build IDs also change, so existing build URLs stop working. We can plan for this together during scoping.\n2. The import has a size limit of about 1.5 GB, and history can be excluded to fit. Our specialists will confirm how much of your build history can move.\n3. We will check scheduling against your end of Q2 target as part of scoping.\n\nTo prepare, could you tell us:\n\n1. Which build history do you need to keep, and for how far back?\n2. How large is your current data without artifacts and logs, if you know?\n3. Which operating systems do your 20 agents run, and do any need to stay on your own infrastructure?\n4. Which plugins and external integrations do your builds depend on?\n5. Can our specialists have remote access to your systems, and are there any freeze periods to avoid?\n\nIf it helps, we can also set up a free discovery call to go through history, agents, and the migration plan: [booking link]\n\nAfter your reply, our specialists will review your setup and propose a scope and quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: M1 (TeamCity Deployment & Migration, hands-on)\nFlags:\n- K1: \"End of Q2\" read as 2027-06-30 (calendar year), about 29 weeks out. Project lead time is not published. Check their fiscal calendar and capacity.\n- K1/K2: Quotes are valid 45 business days. Their procurement time is unknown.\n- History: Customer expects build history to move. Sources conflict (older support articles say no historical data migrates). Resolve before quoting.\n- K6: Confirm TeamCity Cloud subscription status on the call.\n- R4: Remote access policy is unknown (asked).\n- K14: A weekend or after-hours cut-over is billed at 1.5x rates. Raise during scoping if relevant.\nConfirm before sending:\n- [booking link]\n- Cloud agent setup is within M1 scope\n- How much build history can transfer\n- Whether version 2025.07 needs an upgrade or other preparation before import (not covered in the catalog)\nDate used: 2026-12-08\n```",
+ "first_draft": "```text\nSubject: Re: Moving to TeamCity Cloud\n\nHi Jonas,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your setup. Yes, we offer hands-on help with moving from TeamCity On-Premises to TeamCity Cloud.\n\nThe service is TeamCity Deployment & Migration, which covers re-creating your existing setup, transferring data, and adjusting configuration. Its hands-on tier fits your move of around 300 build configurations. Our specialists will confirm the scope for setting up your cloud agents.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points that are useful for planning:\n\n1. Build artifacts and build logs are not imported into TeamCity Cloud. Build IDs also change, so existing build URLs stop working.\n2. The import has a size limit of about 1.5 GB, and history can be excluded to fit. Our specialists will confirm how much of your build history can move.\n3. We will check scheduling against your end of Q2 target as part of scoping.\n\nTo prepare, could you tell us:\n\n1. Which build history do you need to keep, and for how far back?\n2. How large is your current data without artifacts and logs, if you know?\n3. Which operating systems do your 20 agents run, and do any need to stay on your own infrastructure?\n4. Which plugins and external integrations do your builds depend on?\n5. Can our specialists have remote access to your systems, and are there any freeze periods to avoid?\n\nWe would be happy to set up a free discovery call to go through history, agents, and the migration plan: [booking link]\n\nAfter your reply, our specialists will review your setup and propose a scope and quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: M1 (TeamCity Deployment & Migration, hands-on)\nFlags:\n- K1: \"End of Q2\" read as 2027-06-30 (calendar year), about 29 weeks out. Project lead time is not published. Check their fiscal calendar and capacity.\n- K1/K2: Quotes are valid 45 business days. Their procurement time is unknown.\n- History: Customer expects build history to move. Sources conflict (older support articles say no historical data migrates). Resolve before quoting.\n- K6: Confirm TeamCity Cloud subscription status on the call.\n- R4: Remote access policy is unknown (asked).\n- K14: A weekend or after-hours cut-over is billed at 1.5x rates. Raise during scoping if relevant.\nConfirm before sending:\n- [booking link]\n- Cloud agent setup is within M1 scope\n- How much build history can transfer\n- Whether version 2025.07 needs an upgrade or other preparation before import (not covered in the catalog)\nDate used: 2026-12-08\n```",
+ "review": {
+  "changes": [
+   {
+    "before": "Build IDs also change, so existing build URLs stop working.",
+    "after": "Build IDs also change, so existing build URLs stop working. We can plan for this together during scoping.",
+    "reason": "The tone rule asks for a limit to be followed by what we can do about it."
+   },
+   {
+    "before": "We would be happy to set up a free discovery call to go through history, agents, and the migration plan: [booking link]",
+    "after": "If it helps, we can also set up a free discovery call to go through history, agents, and the migration plan: [booking link]",
+    "reason": "The customer has already decided to migrate, so the call is offered as optional (K17)."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s9",
+  "created": "2026-12-08T13:44:52",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 81,
+  "review_changes": 2,
+  "claims": {
+   "verified": 5,
+   "policy": 1,
+   "judgment": 5,
+   "confirm": 3,
+   "unverified": 0
+  }
+ }
+}

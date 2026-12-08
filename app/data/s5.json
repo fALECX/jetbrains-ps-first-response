@@ -1,0 +1,135 @@
+{
+ "subject": "Re: Help with YouTrack workflows",
+ "body": "Hi Priya,\n\nThank you for reaching out to JetBrains Professional Services, and for the concrete examples from your move to YouTrack.\n\nWriting YouTrack workflows is not one of our published services, so our specialists will check whether and how we can help with your reassignment and SLA reminder automations. I can't recommend a specific third-party consultant.\n\nIf your team wants to start on this in the meantime, you can find YouTrack help resources here: https://www.jetbrains.com/youtrack/support/\n\nThese questions will help our specialists assess your request:\n\n1. Do you use YouTrack Cloud or YouTrack Server?\n2. When a ticket moves to Review, how should the new assignee be chosen?\n3. What are your SLA targets, and who should get the reminders, and when?\n4. Is your support queue set up as a helpdesk project or a standard project?\n5. Which other Jira automations are you still missing?\n\nWe would also be happy to set up a free discovery call with our Professional Services specialists to go through your Jira automations, what you need in YouTrack, and who would maintain the workflows: [booking link]\n\nOnce we have your answers, our specialists will review them and let you know what is possible.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: Not PS (F6), off-catalog JetBrains topic\nServices: None published. Closest is integration consulting, listed only as an additional service in the E1 description (S6), so it is not offered in the draft.\nFlags:\n- F6: No \"no\" and no promise. Specialists decide whether PS can take this on.\n- Third-party recommendation: declined (catalog §7).\n- SLA reminders: check whether built-in YouTrack features already cover this. The catalog has no facts on it, so the draft makes no claim.\n- D2 plugin development covers IDEs and TeamCity only, so it is not proposed.\n\nConfirm before sending:\n- Whether PS can deliver or advise on YouTrack workflows.\n- [booking link]\n- Optionally add a direct link to the YouTrack workflow documentation. The catalog only has the support page.\n\nDate used: 2026-12-08",
+ "type": "Not PS (F6), off-catalog JetBrains topic",
+ "claims": [
+  {
+   "text": "Writing YouTrack workflows is not one of our published services",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog lists YouTrack workflows as off-catalog, but this is inferred from their absence in the service list, as no source states it.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "so our specialists will check whether and how we can help with your reassignment and SLA reminder automations.",
+   "ref": "F6",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "F6 says to leave feasibility open for the specialists to confirm.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "I can't recommend a specific third-party consultant.",
+   "ref": "7",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This follows the do-not-claim rule against recommending third-party consultants or partners and is not a published fact.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "If your team wants to start on this in the meantime, you can find YouTrack help resources here: https://www.jetbrains.com/youtrack/support/",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The URL is an allowed YouTrack support link, but no snapshot shows that the page has resources for writing workflows.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "These questions will help our specialists assess your request:",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "It is a judgment that these answers will support the specialists' check.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We would also be happy to set up a free discovery call with our Professional Services specialists to go through your Jira automations, what you need in YouTrack, and who would maintain the workflows: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Team policy requires offering a free discovery call, and the booking link is correctly left as a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "Once we have your answers, our specialists will review them and let you know what is possible.",
+   "ref": "F6",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "It promises a follow-up on feasibility, which remains open, and gives no date.",
+   "status": "confirm",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "We moved from Jira to YouTrack last quarter and are missing some of the automation we had before.",
+   "ref": "F6",
+   "why": "It frames the request as YouTrack automation work and prompted the question about other missing Jira automations."
+  },
+  {
+   "text": "we need tickets to be reassigned automatically when they move to Review",
+   "ref": "F6",
+   "why": "This off-catalog workflow need led to the specialist check and the question about choosing the assignee."
+  },
+  {
+   "text": "SLA reminders for our support queue",
+   "ref": "F6",
+   "why": "This workflow need led to the questions about SLA targets, recipients, timing and project type."
+  },
+  {
+   "text": "Do you offer help with writing YouTrack workflows",
+   "ref": "F6",
+   "why": "It led the draft to say this is not a published service without declining, and to offer a discovery call."
+  },
+  {
+   "text": "can you recommend someone who does?",
+   "ref": "7",
+   "why": "It led the draft to state that no specific third-party consultant can be recommended."
+  }
+ ],
+ "raw": "Subject: Re: Help with YouTrack workflows\n\nHi Priya,\n\nThank you for reaching out to JetBrains Professional Services, and for the concrete examples from your move to YouTrack.\n\nWriting YouTrack workflows is not one of our published services, so our specialists will check whether and how we can help with your reassignment and SLA reminder automations. I can't recommend a specific third-party consultant.\n\nIf your team wants to start on this in the meantime, you can find YouTrack help resources here: https://www.jetbrains.com/youtrack/support/\n\nThese questions will help our specialists assess your request:\n\n1. Do you use YouTrack Cloud or YouTrack Server?\n2. When a ticket moves to Review, how should the new assignee be chosen?\n3. What are your SLA targets, and who should get the reminders, and when?\n4. Is your support queue set up as a helpdesk project or a standard project?\n5. Which other Jira automations are you still missing?\n\nWe would also be happy to set up a free discovery call with our Professional Services specialists to go through your Jira automations, what you need in YouTrack, and who would maintain the workflows: [booking link]\n\nOnce we have your answers, our specialists will review them and let you know what is possible.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F6), off-catalog JetBrains topic\nServices: None published. Closest is integration consulting, listed only as an additional service in the E1 description (S6), so it is not offered in the draft.\nFlags:\n- F6: No \"no\" and no promise. Specialists decide whether PS can take this on.\n- Third-party recommendation: declined (catalog §7).\n- SLA reminders: check whether built-in YouTrack features already cover this. The catalog has no facts on it, so the draft makes no claim.\n- D2 plugin development covers IDEs and TeamCity only, so it is not proposed.\n\nConfirm before sending:\n- Whether PS can deliver or advise on YouTrack workflows.\n- `[booking link]`\n- Optionally add a direct link to the YouTrack workflow documentation. The catalog only has the support page.\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: Help with YouTrack workflows\n\nHi Priya,\n\nThank you for reaching out to JetBrains Professional Services, and for the concrete examples from your move to YouTrack.\n\nWriting YouTrack workflows is not one of our published services, so our specialists will check how we can help with your reassignment and SLA reminder automations. I can't recommend a specific third-party consultant.\n\nIf your team wants to start on this in the meantime, you can find YouTrack help resources here: https://www.jetbrains.com/youtrack/support/\n\nThese questions will help our specialists assess your request:\n\n1. Do you use YouTrack Cloud or YouTrack Server?\n2. When a ticket moves to Review, how should the new assignee be chosen?\n3. What are your SLA targets, and who should get the reminders, and when?\n4. Is your support queue set up as a helpdesk project or a standard project?\n5. Which other Jira automations are you still missing?\n\nWe would also be happy to set up a free discovery call with our Professional Services specialists to go through your Jira automations, what you need in YouTrack, and who would maintain the workflows: [booking link]\n\nOnce we have your answers, our specialists will review them and let you know what is possible.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F6), off-catalog JetBrains topic\nServices: None published. Closest is integration consulting, listed only as an additional service in the E1 description (S6), so it is not offered in the draft.\nFlags:\n- F6: No \"no\" and no promise. Specialists decide whether PS can take this on.\n- Third-party recommendation: declined (catalog §7).\n- SLA reminders: check whether built-in YouTrack features already cover this. The catalog has no facts on it, so the draft makes no claim.\n- D2 plugin development covers IDEs and TeamCity only, so it is not proposed.\n\nConfirm before sending:\n- Whether PS can deliver or advise on YouTrack workflows.\n- `[booking link]`\n- Optionally add a direct link to the YouTrack workflow documentation. The catalog only has the support page.\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "so our specialists will check how we can help with your reassignment and SLA reminder automations.",
+    "after": "so our specialists will check whether and how we can help with your reassignment and SLA reminder automations.",
+    "reason": "\"How we can help\" presumed that help is available, which is not yet confirmed."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s5",
+  "created": "2026-12-08T13:43:06",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 53,
+  "review_changes": 1,
+  "claims": {
+   "verified": 0,
+   "policy": 1,
+   "judgment": 4,
+   "confirm": 2,
+   "unverified": 0
+  }
+ }
+}

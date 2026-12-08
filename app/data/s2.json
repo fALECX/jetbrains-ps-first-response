@@ -1,0 +1,179 @@
+{
+ "subject": "Re: AI coding tools for your developers",
+ "body": "Hello Tom,\n\nThank you for reaching out to JetBrains Professional Services about AI coding tools for your developers.\n\nYes, we can help, both with deciding how to adopt AI and with training your developers to use it. These are the services that typically fit:\n\n1. AI Adoption Roadmap & Consulting: we help identify bottlenecks, define an AI usage strategy, and align adoption with measurable KPIs. This suits you while you are still looking into your options.\n\n2. AI-Powered Development in JetBrains IDEs: a private 6-hour workshop on AI Assistant and Junie, including privacy-aligned use and review of AI-generated code. It helps your developers once you have chosen your direction.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\nTo point you in the right direction, could you tell us:\n\n1. How many developers are involved, and which IDEs do they use?\n2. Which AI tools, if any, do they use or have approval to use today?\n3. Does your organization have rules on where source code and data may be processed, for example cloud or on-premises only?\n\nWe would be happy to set up a free discovery call with our Professional Services specialists to cover your goals, your security requirements, and a sensible first step: [booking link]\n\nOnce we have your answers, we can suggest where to start.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS\nServices: C1, E2\nFlags:\n- R1: they are at the \"where do we start\" stage, so strategy comes before the workshop.\n- K20: thin request, so the reply is short with 3 questions.\n- K9: insurance is a regulated sector. Expect a vendor risk review. No compliance or certification claims made.\n- K7/R3: the workshop needs JetBrains AI Ultimate (cloud). If code cannot leave their network, consider AI Enterprise via IDE Services (M2).\n- K6: their IDEs and licenses are unknown. If they only want license pricing or a product comparison, involve Sales Support (F3).\n\nConfirm before sending:\n- [booking link]\n- C1 has no own page, scope, delivery terms or lead time published.\n\nDate used: 2026-12-08",
+ "type": "PS",
+ "claims": [
+  {
+   "text": "Yes, we can help, both with deciding how to adopt AI and with training your developers to use it.",
+   "ref": "R1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The affirmative answer combines the strategy service (C1) and the AI workshop (E2) to match a broad request.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "These are the services that typically fit:",
+   "ref": "R1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Choosing these services is a judgment about fit, appropriately hedged with \"typically\".",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "AI Adoption Roadmap & Consulting: we help identify bottlenecks, define an AI usage strategy, and align adoption with measurable KPIs.",
+   "ref": "C1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "We can help you identify bottlenecks, define AI usage strategy, and align adoption with measurable KPIs.",
+   "why": "The description matches the published additional service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "This suits you while you are still looking into your options.",
+   "ref": "C1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The fit with the customer's stage is inferred, not published.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "a private",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Dedicated training for your team only — no open enrollment, no outside participants.",
+   "why": "The workshop is published as a closed session for one customer.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "6-hour workshop",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Single-day, online, 6-hour workshop for up to 16 participants.",
+   "why": "The duration is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "on AI Assistant and Junie",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S2",
+   "source_quote": "Learn how to use AI Assistant and Junie in JetBrains IDEs to speed up or automate coding tasks",
+   "why": "The tools covered are published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "including privacy-aligned use and review of AI-generated code.",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S7",
+   "source_quote": "Understand JetBrains AI features in line with organizational privacy and security",
+   "why": "The service description lists privacy-aligned use, and its next learning point covers validating and reviewing AI-generated code.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "It helps your developers once you have chosen your direction.",
+   "ref": "R1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Placing the workshop after the strategy work is a sequencing judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-edu-ai/",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "This workshop is designed to ensure your AI investment delivers measurable results.",
+   "why": "The link is the published page for this workshop and is listed among the catalog sources.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "We would be happy to set up a free discovery call with our Professional Services specialists to cover your goals, your security requirements, and a sensible first step: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Team policy requires offering a free discovery call, and the booking link is correctly left as a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "Once we have your answers, we can suggest where to start.",
+   "ref": "2.6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a proposed next step in the process, not a published commitment.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "Northgate Insurance",
+   "ref": "K9",
+   "why": "An insurer is likely regulated, which prompts the questions on code and data processing and the mention of security requirements."
+  },
+  {
+   "text": "We are looking into AI coding tools",
+   "ref": "R1",
+   "why": "The early exploration stage led the draft to put strategy consulting before the workshop."
+  },
+  {
+   "text": "AI coding tools for our developers",
+   "ref": "E2",
+   "why": "The developer focus led to proposing the AI workshop and asking about IDEs and current tools."
+  },
+  {
+   "text": "would like to understand what you can offer",
+   "ref": "C1",
+   "why": "The open request led the draft to outline two services and ask scoping questions."
+  },
+  {
+   "text": "Can you help us?",
+   "ref": "R1",
+   "why": "The direct question led to the opening \"Yes, we can help\"."
+  }
+ ],
+ "raw": "Subject: Re: AI coding tools for your developers\n\nHello Tom,\n\nThank you for reaching out to JetBrains Professional Services about AI coding tools for your developers.\n\nYes, we can help, both with deciding how to adopt AI and with training your developers to use it. These are the services that typically fit:\n\n1. AI Adoption Roadmap & Consulting: we help identify bottlenecks, define an AI usage strategy, and align adoption with measurable KPIs. This suits you while you are still looking into your options.\n\n2. AI-Powered Development in JetBrains IDEs: a private 6-hour workshop on AI Assistant and Junie, including privacy-aligned use and review of AI-generated code. It helps your developers once you have chosen your direction.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\nTo point you in the right direction, could you tell us:\n\n1. How many developers are involved, and which IDEs do they use?\n2. Which AI tools, if any, do they use or have approval to use today?\n3. Does your organization have rules on where source code and data may be processed, for example cloud or on-premises only?\n\nWe would be happy to set up a free discovery call with our Professional Services specialists to cover your goals, your security requirements, and a sensible first step: [booking link]\n\nOnce we have your answers, we can suggest where to start.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: C1, E2\nFlags:\n- R1: they are at the \"where do we start\" stage, so strategy comes before the workshop.\n- K20: thin request, so the reply is short with 3 questions.\n- K9: insurance is a regulated sector. Expect a vendor risk review. No compliance or certification claims made.\n- K7/R3: the workshop needs JetBrains AI Ultimate (cloud). If code cannot leave their network, consider AI Enterprise via IDE Services (M2).\n- K6: their IDEs and licenses are unknown. If they only want license pricing or a product comparison, involve Sales Support (F3).\n\nConfirm before sending:\n- [booking link]\n- C1 has no own page, scope, delivery terms or lead time published.\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: AI coding tools for your developers\n\nHello Tom,\n\nThank you for reaching out to JetBrains Professional Services about AI coding tools for your developers.\n\nYes, we can help, both with deciding how to adopt AI and with training your developers to use it. These are the services that typically fit:\n\n1. AI Adoption Roadmap & Consulting: we help identify bottlenecks, define an AI usage strategy, and align adoption with measurable KPIs. This suits you while you are still looking into your options.\n\n2. AI-Powered Development in JetBrains IDEs: a private 6-hour workshop on AI Assistant and Junie, including privacy-aligned use and review of AI-generated code. It helps your developers once you have chosen your direction.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\nTo point you in the right direction, could you tell us:\n\n1. How many developers are involved, and which IDEs do they use?\n2. Which AI tools, if any, do they use or have approval to use today?\n3. Does your organization have rules on where source code and data may be processed, for example cloud or on-premises only?\n\nWe would be happy to set up a free discovery call with our Professional Services specialists to cover your goals, your security requirements, and a sensible first step: [booking link]\n\nOnce we have your answers, we can suggest where to start.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: C1, E2\nFlags:\n- R1: they are at the \"where do we start\" stage, so strategy comes before the workshop.\n- K20: thin request, so the reply is short with 3 questions.\n- K9: insurance is a regulated sector. Expect a vendor risk review. No compliance or certification claims made.\n- K7/R3: the workshop needs JetBrains AI Ultimate (cloud). If code cannot leave their network, consider AI Enterprise via IDE Services (M2).\n- K6: their IDEs and licenses are unknown. If they only want license pricing or a product comparison, involve Sales Support (F3).\n\nConfirm before sending:\n- [booking link]\n- C1 has no own page, scope, delivery terms or lead time published.\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s2",
+  "created": "2026-12-08T13:42:00",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 42,
+  "review_changes": 0,
+  "claims": {
+   "verified": 6,
+   "policy": 1,
+   "judgment": 5,
+   "confirm": 0,
+   "unverified": 0
+  }
+ }
+}

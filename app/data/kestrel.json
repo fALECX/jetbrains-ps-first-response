@@ -1,0 +1,400 @@
+{
+ "subject": "Re: AI strategy and Jenkins review at Kestrel Payments",
+ "body": "Dear Mark,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your plans and constraints.\n\nWe can help with both AI adoption and your Jenkins review. We will check what is possible for delivery in Dutch. For AI, we suggest starting with strategy, then enabling developers and automating processes.\n\n1. AI Adoption Roadmap & Consulting identifies bottlenecks, defines an AI usage strategy, and aligns it with measurable KPIs. This fits your early stage and your 2027 goal.\n\n2. AI-Powered Development in JetBrains IDEs is a private 6-hour workshop on AI Assistant and Junie. It covers day-to-day development. Sessions are designed for 16 people, so training all 120 developers would typically take eight.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\n3. AI Agents & Agentic Workflows Development: we build agents for your internal processes, or guide your team in building them.\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\n4. TeamCity Deployment & Migration includes an advisory option where your team keeps control. We suggest assessing your nine-year-old Jenkins setup first, before deciding on any migration.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points for your planning:\n\n- Security: the workshop normally uses JetBrains AI Ultimate, which is cloud-based. AI Enterprise, part of JetBrains IDE Services, supports air-gapped operation with on-premises models. Our specialists will confirm what works under your policy. TeamCity guidance can work without external access to your systems.\n- Timing: with about three months of procurement, a January start for contracted services is unlikely, but we can begin scoping now. Workshops are typically scheduled within 8 weeks of a request.\n- Language: the workshop is in English, with other languages available on request, which may add lead time. We will check Dutch for the other services.\n- Single agreement: this could be one statement of work covering several services, or our PS Access Pass (prepaid credits, valid for 12 months). We will advise after scoping.\n\nTo prepare a proposal, it would help to know:\n\n1. Does your policy allow any cloud AI or remote access by consultants, or is everything on-premises only?\n2. Which AI tools and JetBrains licenses (including AI and IDE Services) do you have today?\n3. Which internal processes do you want to automate, and do they involve personal data?\n4. Roughly how many Jenkins jobs, agents, and plugins do you run?\n5. What does procurement need from us, and by when do they need a quote?\n\nWe would be glad to set up a free discovery call with our specialists to cover your AI goals, security policy, Jenkins setup, and timeline: [booking link]\n\nAfter your reply and the call, we will scope the work and prepare the proposal.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS\nServices: C1, E2, C2/D1, C3; M2 as the security option; X1 as the contract option\n\nFlags:\n- K1: procurement started today would end around early March 2027. A workshop requested only after signature could land around May. Lead times for the other services are unpublished.\n- K2: a quote is valid for 45 business days, shorter than their procurement. Time its issue or plan a re-issue.\n- K3: Dutch is only \"on request\" for E2 and unpublished for everything else.\n- K6/K7/R3: E2 requires AI Ultimate and internet access, which may conflict with \"no source code may leave our network\". Feasibility with local models is not published (R13). M2 also needs Kubernetes or Docker and a customer person to run the installation.\n- K8/R11: payment data may be involved. Personal data needs a DPA.\n- K9: regulated payment provider. Expect a vendor risk review, possibly under DORA. Make no compliance or certification claims.\n- R5: they have not chosen TeamCity, so position this as an assessment.\n- R6: Access Pass is remote only and credits expire. Do not size it before scoping.\n- C1 has no page of its own, so it has no link, and its scope and delivery are unpublished.\n- The email lists four services plus IDE Services as the security option. Cut the latter if you want to stay strictly within four.\n\nConfirm before sending:\n- [booking link]\n- Dutch delivery options\n- AI workshop feasibility under their security policy\n- C1 availability and scope\n- Single SOW or Access Pass\n- Whether a Jenkins assessment can be scoped under the TeamCity consultancy tier\n\nDate used: 2026-12-08",
+ "type": "PS",
+ "claims": [
+  {
+   "text": "We can help with both AI adoption and your Jenkins review.",
+   "ref": "R14",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Matching the two needs to C1, E2, D1 and C3 is a judgment, and a Jenkins review is not a separately published service.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We will check what is possible for delivery in Dutch.",
+   "ref": "K3",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Dutch delivery is not confirmed and is left as an open item.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "For AI, we suggest starting with strategy, then enabling developers and automating processes.",
+   "ref": "R1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The sequencing is the recommendation set out in rule R1.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "AI Adoption Roadmap & Consulting identifies bottlenecks, defines an AI usage strategy, and aligns it with measurable KPIs.",
+   "ref": "C1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "We can help you identify bottlenecks, define AI usage strategy, and align adoption with measurable KPIs.",
+   "why": "The workshop page publishes this description.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "This fits your early stage and your 2027 goal.",
+   "ref": "C1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is an assessment of fit.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "AI-Powered Development in JetBrains IDEs is a private 6-hour workshop",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Single-day, online, 6-hour workshop for up to 16 participants.",
+   "why": "The format is published, and the same page describes it as a private service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "on AI Assistant and Junie",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S2",
+   "source_quote": "Learn how to use AI Assistant and Junie in JetBrains IDEs to speed up or automate coding tasks",
+   "why": "The service menu names both tools.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "It covers day-to-day development.",
+   "ref": "R2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Mapping the workshop to the customer's day-to-day development track is a judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Sessions are designed for 16 people",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S7",
+   "source_quote": "Group size : designed for up to 16 participants.",
+   "why": "The group size is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "so training all 120 developers would typically take eight.",
+   "ref": "R7",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is calculated as 120 divided by 16, rounded up.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-edu-ai/",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "This workshop is designed to ensure your AI investment delivers measurable results.",
+   "why": "This is the published page for the workshop.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "AI Agents & Agentic Workflows Development: we build agents for your internal processes, or guide your team in building them.",
+   "ref": "D1",
+   "tag": "P",
+   "source": "S10",
+   "source_quote": "whether you want strategic guidance, direct hands-on help with collaborative development, or custom development.",
+   "why": "The page offers both custom development and guidance for workflow agents.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-dev-ai-agents",
+   "ref": "D1",
+   "tag": "P",
+   "source": "S10",
+   "source_quote": "Leverage JetBrains Professional Services to implement predictable, fault-tolerant agentic workflows using Koog or framework of your choice",
+   "why": "This is the published page for the agents service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "TeamCity Deployment & Migration includes an advisory option where your team keeps control.",
+   "ref": "C3",
+   "tag": "P",
+   "source": "S2",
+   "source_quote": "Your team retains full control while receiving advisory support.",
+   "why": "The consultancy tier is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "We suggest assessing your nine-year-old Jenkins setup first, before deciding on any migration.",
+   "ref": "R5",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Assessing before migrating is the recommendation in rule R5.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps/menu/ps-dep-tc/",
+   "ref": "C3",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "Our Professional Services team offers expert support to help you deploy, configure, and migrate to TeamCity with confidence.",
+   "why": "This is the published page for the TeamCity service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "the workshop normally uses JetBrains AI Ultimate",
+   "ref": "E2",
+   "tag": "P",
+   "source": "S7",
+   "source_quote": "Access to JetBrains AI Ultimate.",
+   "why": "AI Ultimate is a published prerequisite.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "which is cloud-based",
+   "ref": "R3",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog calls it a cloud subscription, but the source snapshots do not state this.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "AI Enterprise, part of JetBrains IDE Services, supports air-gapped operation with on-premises models.",
+   "ref": "R3",
+   "tag": "P",
+   "source": "S13",
+   "source_quote": "IDE Services supports the following on-premises solutions for air-gapped operations of AI Enterprise.",
+   "why": "The documentation publishes air-gapped operation with on-premises model servers.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Our specialists will confirm what works under your policy.",
+   "ref": "R3",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Compliance with the customer's policy is open.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "TeamCity guidance can work without external access to your systems.",
+   "ref": "R4",
+   "tag": "P",
+   "source": "S8",
+   "source_quote": "Our guidance ensures your TeamCity deployment adheres to strict security standards and best practices, facilitating compliance without requiring external access to your systems.",
+   "why": "The TeamCity page states this.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "with about three months of procurement, a January start for contracted services is unlikely, but we can begin scoping now.",
+   "ref": "K1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Three months from 2026-12-08 runs past January, and starting scoping in parallel is the suggested handling.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Workshops are typically scheduled within 8 weeks of a request.",
+   "ref": "2.3",
+   "tag": "P",
+   "source": "S7",
+   "source_quote": "Lead time : trainings are typically scheduled within 8 weeks of request.",
+   "why": "The lead time is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "the workshop is in English, with other languages available on request, which may add lead time.",
+   "ref": "2.4",
+   "tag": "P",
+   "source": "S7",
+   "source_quote": "the language of instruction is English. Delivery in other languages is\navailable\nupon\nrequest\nbut\nmay\nincrease\nlead\ntime",
+   "why": "The service description states this.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "We will check Dutch for the other services.",
+   "ref": "K3",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Delivery languages for the other services are not published.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "this could be one statement of work covering several services",
+   "ref": "R6",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "means the Consulting Services, Deployment Services, Development Services, Migration Services, and/or Training Services provided by JetBrains to the Customer, as specified in an Ordering Document.",
+   "why": "The Terms allow combined services in an Ordering Document, which includes a statement of work.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "or our PS Access Pass (prepaid credits, valid for 12 months)",
+   "ref": "X1",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "The Customer must use all such Credits within twelve (12) months from the date of purchase",
+   "why": "The credit validity period is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "We will advise after scoping.",
+   "ref": "R6",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "The choice of agreement structure is left to the specialist.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "We would be glad to set up a free discovery call with our specialists to cover your AI goals, security policy, Jenkins setup, and timeline: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Offering a free discovery call is assignment policy.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "After your reply and the call, we will scope the work and prepare the proposal.",
+   "ref": "2.6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This process step follows from the call being the place to scope and price.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "Kestrel Payments is a payment services provider",
+   "ref": "K9",
+   "why": "A regulated buyer led to the question about what procurement needs from us."
+  },
+  {
+   "text": "around 120 developers",
+   "ref": "R7",
+   "why": "This led to the estimate of eight workshops."
+  },
+  {
+   "text": "working mainly with IntelliJ-based IDEs",
+   "ref": "E2",
+   "why": "This supports proposing the AI workshop for JetBrains IDEs."
+  },
+  {
+   "text": "both in day-to-day development and in automating internal processes",
+   "ref": "R2",
+   "why": "This led to separate development and process tracks."
+  },
+  {
+   "text": "We are at an early stage and would welcome your view on where to start.",
+   "ref": "R1",
+   "why": "This led to putting strategy first."
+  },
+  {
+   "text": "we are reviewing our Jenkins setup",
+   "ref": "R5",
+   "why": "A review rather than a chosen migration led to suggesting assessment first."
+  },
+  {
+   "text": "no source code may leave our network",
+   "ref": "R3",
+   "why": "This led to the security note, the AI Enterprise option and the policy question."
+  },
+  {
+   "text": "Our budget year starts in January, and we would like to begin then.",
+   "ref": "K1",
+   "why": "This led to the timing caveat."
+  },
+  {
+   "text": "Onboarding a new vendor usually takes our procurement department about three months",
+   "ref": "K2",
+   "why": "This led to the January warning and the question about the quote deadline."
+  },
+  {
+   "text": "we would prefer to cover all services under a single agreement",
+   "ref": "R6",
+   "why": "This led to the statement of work and Access Pass options."
+  },
+  {
+   "text": "if the services could be delivered in Dutch",
+   "ref": "K3",
+   "why": "This led to the language note without a promise of Dutch delivery."
+  }
+ ],
+ "raw": "Subject: Re: AI strategy and Jenkins review at Kestrel Payments\n\nDear Mark,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your plans and constraints.\n\nWe can help with both AI adoption and your Jenkins review. We will check what is possible for delivery in Dutch. For AI, we suggest starting with strategy, then enabling developers and automating processes.\n\n1. AI Adoption Roadmap & Consulting identifies bottlenecks, defines an AI usage strategy, and aligns it with measurable KPIs. This fits your early stage and your 2027 goal.\n\n2. AI-Powered Development in JetBrains IDEs is a private 6-hour workshop on AI Assistant and Junie. It covers day-to-day development. Sessions are designed for 16 people, so training all 120 developers would typically take eight.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\n3. AI Agents & Agentic Workflows Development: we build agents for your internal processes, or guide your team in building them.\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\n4. TeamCity Deployment & Migration includes an advisory option where your team keeps control. We suggest assessing your nine-year-old Jenkins setup first, before deciding on any migration.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points for your planning:\n\n- Security: the workshop normally uses JetBrains AI Ultimate, which is cloud-based. AI Enterprise, part of JetBrains IDE Services, supports air-gapped operation with on-premises models. Our specialists will confirm what works under your policy. TeamCity guidance can work without external access to your systems.\n- Timing: with about three months of procurement, a January start for contracted services is unlikely, but we can begin scoping now. Workshops are typically scheduled within 8 weeks of a request.\n- Language: the workshop is in English, with other languages available on request, which may add lead time. We will check Dutch for the other services.\n- Single agreement: this could be one statement of work covering several services, or our PS Access Pass (prepaid credits, valid for 12 months). We will advise after scoping.\n\nTo prepare a proposal, it would help to know:\n\n1. Does your policy allow any cloud AI or remote access by consultants, or is everything on-premises only?\n2. Which AI tools and JetBrains licenses (including AI and IDE Services) do you have today?\n3. Which internal processes do you want to automate, and do they involve personal data?\n4. Roughly how many Jenkins jobs, agents, and plugins do you run?\n5. What does procurement need from us, and by when do they need a quote?\n\nWe would be glad to set up a free discovery call with our specialists to cover your AI goals, security policy, Jenkins setup, and timeline: [booking link]\n\nAfter your reply and the call, we will scope the work and prepare the proposal.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\n\nType: PS\nServices: C1, E2, C2/D1, C3; M2 as the security option; X1 as the contract option\n\nFlags:\n- K1: procurement started today would end around early March 2027. A workshop requested only after signature could land around May. Lead times for the other services are unpublished.\n- K2: a quote is valid for 45 business days, shorter than their procurement. Time its issue or plan a re-issue.\n- K3: Dutch is only \"on request\" for E2 and unpublished for everything else.\n- K6/K7/R3: E2 requires AI Ultimate and internet access, which may conflict with \"no source code may leave our network\". Feasibility with local models is not published (R13). M2 also needs Kubernetes or Docker and a customer person to run the installation.\n- K8/R11: payment data may be involved. Personal data needs a DPA.\n- K9: regulated payment provider. Expect a vendor risk review, possibly under DORA. Make no compliance or certification claims.\n- R5: they have not chosen TeamCity, so position this as an assessment.\n- R6: Access Pass is remote only and credits expire. Do not size it before scoping.\n- C1 has no page of its own, so it has no link, and its scope and delivery are unpublished.\n- The email lists four services plus IDE Services as the security option. Cut the latter if you want to stay strictly within four.\n\nConfirm before sending:\n- [booking link]\n- Dutch delivery options\n- AI workshop feasibility under their security policy\n- C1 availability and scope\n- Single SOW or Access Pass\n- Whether a Jenkins assessment can be scoped under the TeamCity consultancy tier\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: AI strategy and Jenkins review at Kestrel Payments\n\nDear Mark,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear overview of your plans and constraints.\n\nWe can help with both AI adoption and your Jenkins review. Delivery in Dutch is something we need to check. For AI, we suggest starting with strategy, then enabling developers and automating processes.\n\n1. AI Adoption Roadmap & Consulting identifies bottlenecks, defines an AI usage strategy, and aligns it with measurable KPIs. This fits your early stage and your 2027 goal.\n\n2. AI-Powered Development in JetBrains IDEs is a private 6-hour workshop on AI Assistant and Junie. It covers day-to-day development. Sessions are designed for 16 people, so training all 120 developers would typically take eight.\nhttps://lp.jetbrains.com/ps-edu-ai/\n\n3. AI Agents & Agentic Workflows: we build agents for your internal processes, or guide your team in building them.\nhttps://lp.jetbrains.com/ps-dev-ai-agents\n\n4. TeamCity Deployment & Migration includes an advisory option where your team keeps control. We suggest assessing your nine-year-old Jenkins setup first, before deciding on any migration.\nhttps://lp.jetbrains.com/ps/menu/ps-dep-tc/\n\nSome points for your planning:\n\n- Security: the workshop normally uses JetBrains AI Ultimate, which is cloud-based. AI Enterprise, part of JetBrains IDE Services, supports air-gapped operation with on-premises models. Our specialists will confirm what works under your policy. TeamCity guidance can work without external access to your systems.\n- Timing: with about three months of procurement, a January start for contracted services is unlikely, but we can begin scoping now. Workshops are typically scheduled within 8 weeks of a request.\n- Language: the workshop is in English, with other languages available on request, which may add lead time. We will check Dutch for the other services.\n- Single agreement: this could be one statement of work covering several services, or our PS Access Pass (prepaid credits, valid for 12 months). We will advise after scoping.\n\nTo prepare a proposal, it would help to know:\n\n1. Does your policy allow any cloud AI or remote access by consultants, or is everything on-premises only?\n2. Which AI tools and JetBrains licenses (including AI and IDE Services) do you have today?\n3. Which internal processes do you want to automate, and do they involve personal data?\n4. Roughly how many Jenkins jobs, agents, and plugins do you run?\n5. What does procurement need from us, and by when do they need a quote?\n\nWe would be glad to set up a free discovery call with our specialists to cover your AI goals, security policy, Jenkins setup, and timeline: [booking link]\n\nAfter your reply and the call, we will scope the work and prepare the proposal.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\n\nType: PS\nServices: C1, E2, C2/D1, C3; M2 as the security option; X1 as the contract option\n\nFlags:\n- K1: procurement started today would end around early March 2027. A workshop requested only after signature could land around May. Lead times for the other services are unpublished.\n- K2: a quote is valid for 45 business days, shorter than their procurement. Time its issue or plan a re-issue.\n- K3: Dutch is only \"on request\" for E2 and unpublished for everything else.\n- K6/K7/R3: E2 requires AI Ultimate and internet access, which may conflict with \"no source code may leave our network\". Feasibility with local models is not published (R13). M2 also needs Kubernetes or Docker and a customer person to run the installation.\n- K8/R11: payment data may be involved. Personal data needs a DPA.\n- K9: regulated payment provider. Expect a vendor risk review, possibly under DORA. Make no compliance or certification claims.\n- R5: they have not chosen TeamCity, so position this as an assessment.\n- R6: Access Pass is remote only and credits expire. Do not size it before scoping.\n- C1 has no page of its own, so it has no link, and its scope and delivery are unpublished.\n- The email lists four services plus IDE Services as the security option. Cut the latter if you want to stay strictly within four.\n\nConfirm before sending:\n- [booking link]\n- Dutch delivery options\n- AI workshop feasibility under their security policy\n- C1 availability and scope\n- Single SOW or Access Pass\n- Whether a Jenkins assessment can be scoped under the TeamCity consultancy tier\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "Delivery in Dutch is something we need to check.",
+    "after": "We will check what is possible for delivery in Dutch.",
+    "reason": "Active voice states what we will do, without promising Dutch delivery."
+   },
+   {
+    "before": "AI Agents & Agentic Workflows: we build agents",
+    "after": "AI Agents & Agentic Workflows Development: we build agents",
+    "reason": "The skill requires the exact service name."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "kestrel",
+  "created": "2026-12-08T13:43:31",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 134,
+  "review_changes": 2,
+  "claims": {
+   "verified": 16,
+   "policy": 1,
+   "judgment": 9,
+   "confirm": 4,
+   "unverified": 0
+  }
+ }
+}

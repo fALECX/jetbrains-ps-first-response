@@ -1,0 +1,235 @@
+{
+ "subject": "Re: PL/I support in IntelliJ IDEA",
+ "body": "Dear Martin,\n\nThank you for reaching out to JetBrains Professional Services, and for explaining your PL/I setup. We can discuss a custom PL/I plugin with you. A request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com\n\nOur published services do not include co-funding of product features. The closest option is Custom Plugin Development, where we build plugins for JetBrains IDEs. It could cover syntax highlighting and code navigation for your 25 developers as a plugin that you own, with source code, once paid in full. You can have us build it, build it together with us, or have your team build it with our guidance.\nhttps://lp.jetbrains.com/ps-dev-plugin/\n\nOur specialists will confirm feasibility and scope for PL/I, which depend on your language dialect and mainframe environment.\n\nTo prepare, could you tell us:\n\n1. Which PL/I compiler version do you use, and does the code rely on preprocessors or embedded SQL or CICS?\n2. Where does the source code live, and how do developers access, build, and debug it today?\n3. Beyond highlighting and navigation, which features of your current tool do you depend on?\n4. Are there security rules on external access to your source code or systems?\n5. Would you prefer that we build the plugin, build it together, or guide your team?\n\nWe would be glad to set up a free discovery call with our Professional Services specialists to discuss your requirements, the delivery options, and any vendor review steps at your bank: [booking link]. The call does not require any source code or personal data.\n\nAfter your reply, we will review the details with our specialists and come back to you on a suitable approach.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: Mixed (F2 product request, with D2 as the PS alternative)\n\nServices: D2 / C4 Custom Plugin Development\n\nFlags:\n- F2/R14: PL/I in the core product is a product request. No roadmap promise is made.\n- Co-funding: no such model is in the catalog. Check whether product management or sales wants to hear this directly from a bank. If so, add a named contact, since he asked who to talk to.\n- K9: regulated bank. Expect a vendor risk or ICT third-party review.\n- K7: bank source code. Ask for the policy wording if question 4 shows restrictions.\n- R9: relevant if they want to maintain the plugin themselves.\n- Feasibility: PL/I and mainframe tooling are not covered by the catalog. Check specialist capability before the call, and check for existing PL/I plugins.\n\nConfirm before sending:\n- [booking link]\n- PL/I feasibility and scope\n- Whether there is a product-side contact for the co-funding offer\n- Price and lead time are unpublished and not mentioned in the draft\n\nDate used: 2026-12-08",
+ "type": "Mixed (F2 product request, with D2 as the PS alternative)",
+ "claims": [
+  {
+   "text": "We can discuss a custom PL/I plugin with you.",
+   "ref": "D2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Plugin development covers language support, but applying it to PL/I is an inference and feasibility is unconfirmed.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "A request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com",
+   "ref": "F2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This follows the catalog's routing for product requests and uses a permitted link.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Our published services do not include co-funding of product features.",
+   "ref": "F2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "No source mentions co-funding, so this is inferred from its absence.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The closest option is Custom Plugin Development",
+   "ref": "F2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Calling this the closest alternative is a judgment based on the F2 route.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "where we build plugins for JetBrains IDEs.",
+   "ref": "D2",
+   "tag": "P",
+   "source": "S9",
+   "source_quote": "JetBrains Professional Services specializes in custom plugin development, enhancing the functionality of JetBrains tools and integrating them with other systems.",
+   "why": "The service page publishes custom plugin development for JetBrains tools, including IDEs.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "It could cover syntax highlighting and code navigation for your 25 developers",
+   "ref": "D2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The sources mention programming language support but not these features for PL/I.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "as a plugin that you own, with source code",
+   "ref": "D2",
+   "tag": "P",
+   "source": "S9",
+   "source_quote": "Keep complete control over your plugin with the provided source code.",
+   "why": "The service page publishes customer control of the plugin and provision of source code.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "once paid in full.",
+   "ref": "2.5",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "Subject to the Customer's full payment of the applicable Price, JetBrains hereby irrevocably assigns to the Customer all of its right, title, and interest in and to the Deliverables",
+   "why": "The Terms make assignment of Deliverables conditional on full payment, while JetBrains keeps its Background IP.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "You can have us build it, build it together with us, or have your team build it with our guidance.",
+   "ref": "D2",
+   "tag": "P",
+   "source": "S9",
+   "source_quote": "whether you want strategic guidance, direct hands-on help with collaborative development, or custom development.",
+   "why": "These match the three published support types.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-dev-plugin/",
+   "ref": "D2",
+   "tag": "P",
+   "source": "S9",
+   "source_quote": "Elevate your JetBrains IDE and TeamCity experience with solutions built just for you.",
+   "why": "This is the published Custom Plugin Development page and a permitted link.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Our specialists will confirm feasibility and scope for PL/I",
+   "ref": "D2",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "PL/I feasibility and scope are not published and remain open.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "which depend on your language dialect and mainframe environment.",
+   "ref": "D2",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "These dependencies are a reasonable technical judgment, not a published fact.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "We would be glad to set up a free discovery call with our Professional Services specialists to discuss your requirements, the delivery options, and any vendor review steps at your bank: [booking link].",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "The free discovery call is assignment policy, vendor review follows K9, and the link is a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "The call does not require any source code or personal data.",
+   "ref": "K11",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "K11 provides this wording for pre-call NDA requests, and applying it here is a judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "After your reply, we will review the details with our specialists and come back to you on a suitable approach.",
+   "ref": "2.6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This follow-up process is a reasonable commitment but is not published.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "Moravia Savings Bank",
+   "ref": "K9",
+   "why": "A regulated finance customer prompted the vendor review mention and the security question."
+  },
+  {
+   "text": "large PL/I codebase on the mainframe",
+   "ref": "D2",
+   "why": "This prompted the PL/I feasibility caveat and questions about dialect and environment."
+  },
+  {
+   "text": "about 25 developers maintaining it",
+   "ref": "D2",
+   "why": "The draft uses this team size to describe who the plugin would serve."
+  },
+  {
+   "text": "old Eclipse-based tool that is no longer updated",
+   "ref": "D2",
+   "why": "This prompted the question about which current features the developers depend on."
+  },
+  {
+   "text": "We would like JetBrains to add PL/I support to IntelliJ IDEA",
+   "ref": "F2",
+   "why": "This product request is routed to the issue tracker, with a custom plugin offered as an alternative."
+  },
+  {
+   "text": "syntax highlighting and code navigation as a minimum",
+   "ref": "D2",
+   "why": "These requirements define the possible plugin scope in the draft."
+  },
+  {
+   "text": "We are prepared to co-fund the development.",
+   "ref": "F2",
+   "why": "This prompted the statement that published services do not include co-funding of product features."
+  },
+  {
+   "text": "Who could we talk to about this?",
+   "ref": "2.6",
+   "why": "This is answered with the issue tracker route and the discovery call offer."
+  }
+ ],
+ "raw": "Subject: Re: PL/I support in IntelliJ IDEA\n\nDear Martin,\n\nThank you for reaching out to JetBrains Professional Services, and for explaining your PL/I setup. We can discuss a custom PL/I plugin with you. A request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com\n\nOur published services do not include co-funding of product features. The closest option is Custom Plugin Development, where we build plugins for JetBrains IDEs. It could cover syntax highlighting and code navigation for your 25 developers as a plugin that you own, with source code, once paid in full. You can have us build it, build it together with us, or have your team build it with our guidance.\nhttps://lp.jetbrains.com/ps-dev-plugin/\n\nOur specialists will confirm feasibility and scope for PL/I, which depend on your language dialect and mainframe environment.\n\nTo prepare, could you tell us:\n\n1. Which PL/I compiler version do you use, and does the code rely on preprocessors or embedded SQL or CICS?\n2. Where does the source code live, and how do developers access, build, and debug it today?\n3. Beyond highlighting and navigation, which features of your current tool do you depend on?\n4. Are there security rules on external access to your source code or systems?\n5. Would you prefer that we build the plugin, build it together, or guide your team?\n\nWe would be glad to set up a free discovery call with our Professional Services specialists to discuss your requirements, the delivery options, and any vendor review steps at your bank: [booking link]. The call does not require any source code or personal data.\n\nAfter your reply, we will review the details with our specialists and come back to you on a suitable approach.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\n\n**INTERNAL NOTE (not for the customer)**\n\nType: Mixed (F2 product request, with D2 as the PS alternative)\n\nServices: D2 / C4 Custom Plugin Development\n\nFlags:\n- F2/R14: PL/I in the core product is a product request. No roadmap promise is made.\n- Co-funding: no such model is in the catalog. Check whether product management or sales wants to hear this directly from a bank. If so, add a named contact, since he asked who to talk to.\n- K9: regulated bank. Expect a vendor risk or ICT third-party review.\n- K7: bank source code. Ask for the policy wording if question 4 shows restrictions.\n- R9: relevant if they want to maintain the plugin themselves.\n- Feasibility: PL/I and mainframe tooling are not covered by the catalog. Check specialist capability before the call, and check for existing PL/I plugins.\n\nConfirm before sending:\n- `[booking link]`\n- PL/I feasibility and scope\n- Whether there is a product-side contact for the co-funding offer\n- Price and lead time are unpublished and not mentioned in the draft\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: PL/I support in IntelliJ IDEA\n\nDear Martin,\n\nThank you for reaching out to JetBrains Professional Services, and for explaining your PL/I setup. We can discuss a custom PL/I plugin with you, while a request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com\n\nOur published services do not include co-funding of product features. The closest option is Custom Plugin Development, where we build plugins for JetBrains IDEs. It could cover syntax highlighting and code navigation for your 25 developers as a plugin that you own, with source code, once paid in full. You can have us build it, build it together with us, or have your team build it with our guidance.\nhttps://lp.jetbrains.com/ps-dev-plugin/\n\nOur specialists will confirm feasibility and scope for PL/I, which depend on your language dialect and mainframe environment.\n\nTo prepare, could you tell us:\n\n1. Which PL/I compiler version do you use, and does the code rely on preprocessors or embedded SQL or CICS?\n2. Where does the source code live, and how do developers access, build, and debug it today?\n3. Beyond highlighting and navigation, which features of your current tool do you depend on?\n4. Are there security rules on external access to your source code or systems?\n5. Would you prefer that we build the plugin, build it together, or guide your team?\n\nWe would be glad to offer a free discovery call with our Professional Services specialists to discuss your requirements, the delivery options, and any vendor review steps at your bank: [booking link]. The call does not require any source code or personal data.\n\nAfter your reply, we will review the details with our specialists and come back to you on a suitable approach.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\n\n**INTERNAL NOTE (not for the customer)**\n\nType: Mixed (F2 product request, with D2 as the PS alternative)\n\nServices: D2 / C4 Custom Plugin Development\n\nFlags:\n- F2/R14: PL/I in the core product is a product request. No roadmap promise is made.\n- Co-funding: no such model is in the catalog. Check whether product management or sales wants to hear this directly from a bank. If so, add a named contact, since he asked who to talk to.\n- K9: regulated bank. Expect a vendor risk or ICT third-party review.\n- K7: bank source code. Ask for the policy wording if question 4 shows restrictions.\n- R9: relevant if they want to maintain the plugin themselves.\n- Feasibility: PL/I and mainframe tooling are not covered by the catalog. Check specialist capability before the call, and check for existing PL/I plugins.\n\nConfirm before sending:\n- `[booking link]`\n- PL/I feasibility and scope\n- Whether there is a product-side contact for the co-funding offer\n- Price and lead time are unpublished and not mentioned in the draft\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "We can discuss a custom PL/I plugin with you, while a request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com",
+    "after": "We can discuss a custom PL/I plugin with you. A request to build PL/I support into IntelliJ IDEA itself belongs with the product team, through our public issue tracker: https://youtrack.jetbrains.com",
+    "reason": "Two shorter sentences follow the style rules and separate the two routes clearly."
+   },
+   {
+    "before": "We would be glad to offer a free discovery call",
+    "after": "We would be glad to set up a free discovery call",
+    "reason": "The wording is more direct and natural."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s7",
+  "created": "2026-12-08T13:44:21",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 84,
+  "review_changes": 2,
+  "claims": {
+   "verified": 5,
+   "policy": 1,
+   "judgment": 8,
+   "confirm": 1,
+   "unverified": 0
+  }
+ }
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "kestrel",
+  "from": "Mark de Vries, Head of Engineering Platform, Kestrel Payments",
+  "subject": "AI strategy 2027 and our Jenkins setup",
+  "time": "09:42",
+  "body": "Dear JetBrains team,\n\nKestrel Payments is a payment services provider based in Rotterdam. Our engineering organization has around 120 developers, working mainly with IntelliJ-based IDEs.\n\nAs part of our 2027 strategy, leadership has asked us to define how AI should be used across engineering, both in day-to-day development and in automating internal processes. We are at an early stage and would welcome your view on where to start.\n\nIn addition, we are reviewing our Jenkins setup, which has been in use for nine years and is now a growing maintenance burden for the team.\n\nPlease note that our information security policy is strict: no source code may leave our network.\n\nWe would appreciate your proposal. Our budget year starts in January, and we would like to begin then. Onboarding a new vendor usually takes our procurement department about three months, so we would prefer to cover all services under a single agreement.\n\nWe would also appreciate it if the services could be delivered in Dutch.\n\nKind regards,\nMark de Vries\nHead of Engineering Platform, Kestrel Payments"
+ },
+ {
+  "id": "s1",
+  "from": "Sanne Visser, Engineering Manager, Brightline Logistics",
+  "subject": "Booking the IntelliJ IDEA workshop",
+  "time": "09:15",
+  "body": "Hi,\n\nWe’d like to book the Productivity with IntelliJ IDEA workshop for our backend team. We have read the service description and the agenda works for us as it is. There will be 14 participants, online, any date in the second half of February.\n\nCould you send us a quote and the next steps for payment? We’ll issue a PO as soon as we have the quote.\n\nBest regards, Sanne"
+ },
+ {
+  "id": "s2",
+  "from": "Tom Harris, Northgate Insurance",
+  "subject": "AI coding tools",
+  "time": "08:57",
+  "body": "Hello,\n\nWe are looking into AI coding tools for our developers and would like to understand what you can offer. Can you help us?\n\nThanks, Tom"
+ },
+ {
+  "id": "s3",
+  "from": "Lukas Brandt, DevOps Lead, Arvento",
+  "subject": "URGENT: build agents keep disconnecting",
+  "time": "08:31",
+  "body": "Hi,\n\nAfter updating to TeamCity 2026.1, our build agents keep disconnecting every few hours. We’ve restarted the server and checked the logs but can’t find the cause. Several teams are blocked.\n\nCan your Professional Services team look into this urgently?\n\nLukas"
+ },
+ {
+  "id": "s4",
+  "from": "Katrin Weber, Leiterin Entwicklungswerkzeuge, Brenner Medizintechnik GmbH",
+  "subject": "Plugin für Anforderungsmanagement",
+  "time": "Mon",
+  "body": "Guten Tag,\n\nwir entwickeln intern ein Tool zur Verwaltung von Anforderungen und möchten es direkt in IntelliJ IDEA integrieren. Unsere Entwickler sollen Anforderungen im Editor sehen und mit dem Code verknüpfen können.\n\nWir haben etwa 60 Entwickler und ein eigenes Team, das das Tool pflegt, aber keine Erfahrung mit der Plugin-Entwicklung. Können Sie uns ein Angebot für die Entwicklung eines solchen Plugins machen?\n\nMit freundlichen Grüßen\nKatrin Weber"
+ },
+ {
+  "id": "s5",
+  "from": "Priya Nair, Head of Support Operations, Clearpath Software",
+  "subject": "YouTrack workflows",
+  "time": "Mon",
+  "body": "Hi,\n\nWe moved from Jira to YouTrack last quarter and are missing some of the automation we had before. For example, we need tickets to be reassigned automatically when they move to Review, and SLA reminders for our support queue.\n\nDo you offer help with writing YouTrack workflows, or can you recommend someone who does?\n\nBest,\nPriya"
+ },
+ {
+  "id": "s6",
+  "from": "Daniel Okafor, VP of Engineering, Fernway Health",
+  "subject": "External audit of our development process",
+  "time": "Mon",
+  "body": "Hello,\n\nOur engineering department has grown from 20 to 90 people in two years, and our processes did not grow with it. Releases are slow and every team works differently.\n\nWe would like an external audit of our development process and recommendations on how to set up our SDLC. We use IntelliJ IDEA, YouTrack and TeamCity. Is this something you do?\n\nKind regards,\nDaniel Okafor"
+ },
+ {
+  "id": "s7",
+  "from": "Martin Svoboda, IT Development Manager, Moravia Savings Bank",
+  "subject": "PL/I support in IntelliJ IDEA",
+  "time": "Fri",
+  "body": "Dear JetBrains team,\n\nWe have a large PL/I codebase on the mainframe and about 25 developers maintaining it. They currently use an old Eclipse-based tool that is no longer updated.\n\nWe would like JetBrains to add PL/I support to IntelliJ IDEA, with syntax highlighting and code navigation as a minimum. We are prepared to co-fund the development. Who could we talk to about this?\n\nKind regards,\nMartin Svoboda"
+ },
+ {
+  "id": "s8",
+  "from": "Elena Gruber, Infrastructure Manager, Kalvex Industrial Systems",
+  "subject": "TeamCity move, on site in Vienna",
+  "time": "Fri",
+  "body": "Hello,\n\nWe plan to move our TeamCity On-Premises installation (about 40 agents) to new servers in our own data center and upgrade it to the latest version.\n\nOur security policy does not allow remote access to this environment, so the work would need to be done on site at our office in Vienna. Could you send us a proposal for an engineer to come to us for this?\n\nBest regards,\nElena Gruber"
+ },
+ {
+  "id": "s9",
+  "from": "Jonas Lindqvist, Platform Engineer, Saltwater Games",
+  "subject": "Moving to TeamCity Cloud",
+  "time": "Thu",
+  "body": "Hi,\n\nWe run TeamCity On-Premises 2025.07 with around 300 build configurations and 20 agents. We’ve decided to move to TeamCity Cloud so we no longer have to maintain the server ourselves.\n\nWe’d like hands-on help with the migration, including moving our build history and setting up cloud agents. Our target is to finish before the end of Q2. Could you share the next steps?\n\nThanks,\nJonas"
+ },
+ {
+  "id": "s10",
+  "from": "Alex, Founder, Bookly",
+  "subject": "AI agent for WhatsApp bookings",
+  "time": "Thu",
+  "body": "hey!\n\nI’m the founder of a small startup (3 people, pre-seed). We want to build an AI agent that answers our customers on WhatsApp and books meetings automatically. We use IntelliJ IDEA Community Edition.\n\nBudget is tight right now. Could you do it for free or for equity? It would be a great case study for you :)\n\nAlex"
+ }
+]

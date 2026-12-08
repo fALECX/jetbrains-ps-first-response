@@ -1,0 +1,215 @@
+{
+ "subject": "Re: TeamCity build agents disconnecting after the 2026.1 update",
+ "body": "Hi Lukas,\n\nI'm sorry the disconnects are blocking your teams. A product incident like this is typically one for TeamCity support rather than Professional Services, and they can investigate it with you:\nhttps://teamcity-support.jetbrains.com\n\nTo help them start, include the following in your request:\n\n1. The exact build number you run now and the version you updated from.\n2. Server logs and logs from an affected agent, covering at least one disconnect.\n3. The times of recent disconnects, and whether all agents or only some are affected.\n4. Your setup: server and agent operating systems, and any proxy or load balancer between them.\n5. What changed along with the update, such as plugins, Java version, or network settings.\n6. That several teams are blocked, so the impact is clear from the start.\n\nPlease remove passwords, tokens, and personal data from the logs before you share them.\n\nYou can find the TeamCity support plans here:\nhttps://www.jetbrains.com/teamcity/support/\n\nOnce your agents are stable, we can help with preventive work, such as planning future upgrades or reviewing your TeamCity architecture. If that is useful, just reply to this email and we can set up a free discovery call.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: Not PS (F1)\nServices: none now; M1/C3 possible later (preventive work)\nFlags:\n- K13: urgent, teams blocked. This is a support case, and PS has no published SLA.\n- M1 does not fit a broken installation that needs a fix now.\n- On-Premises is assumed because Lukas restarted the server. The draft does not state it.\nConfirm before sending:\n- Whether Arvento has a TeamCity or Enterprise Support plan. If so, point Lukas to that channel and consider alerting support or the account contact directly.\n- No placeholders to fill.\nDate used: 2026-12-08",
+ "type": "Not PS (F1)",
+ "claims": [
+  {
+   "text": "A product incident like this is typically one for TeamCity support rather than Professional Services",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Routing a post-upgrade breakage to product support follows F1 and is correctly hedged with \"typically\".",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "they can investigate it with you:",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "F1 routes incidents to support, but no source snapshot describes what support will do.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://teamcity-support.jetbrains.com",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog lists this as an allowed support portal link, but no source snapshot covers it.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "To help them start, include the following in your request:",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is guidance on the support request, based on F1.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The exact build number you run now and the version you updated from.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "F1 says to ask for versions.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Server logs and logs from an affected agent, covering at least one disconnect.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "F1 says to ask for logs, and the level of detail is judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The times of recent disconnects, and whether all agents or only some are affected.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a diagnostic detail chosen by judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Your setup: server and agent operating systems, and any proxy or load balancer between them.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a diagnostic detail chosen by judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "What changed along with the update, such as plugins, Java version, or network settings.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a diagnostic detail chosen by judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "That several teams are blocked, so the impact is clear from the start.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Advice to state the business impact is judgment and promises no response time.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Please remove passwords, tokens, and personal data from the logs before you share them.",
+   "ref": "2.5",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The published personal data rule covers Professional Services, so applying it to support logs and secrets is judgment.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "You can find the TeamCity support plans here:",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog lists a support plans link, but no source snapshot covers the page.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://www.jetbrains.com/teamcity/support/",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The link is on the catalog's allowed list but has no source snapshot.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Once your agents are stable, we can help with preventive work, such as planning future upgrades or reviewing your TeamCity architecture.",
+   "ref": "F1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "F1 allows offering upgrade planning and architecture review later, but the sources do not publish these as defined services.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "If that is useful, just reply to this email and we can set up a free discovery call.",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Offering a free discovery call is assignment policy.",
+   "status": "policy",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "After updating to TeamCity 2026.1",
+   "ref": "F1",
+   "why": "A breakage after an upgrade marks this as a product incident."
+  },
+  {
+   "text": "our build agents keep disconnecting every few hours",
+   "ref": "F1",
+   "why": "A fault in an existing installation is routed to support."
+  },
+  {
+   "text": "We’ve restarted the server and checked the logs but can’t find the cause.",
+   "ref": "F1",
+   "why": "The unresolved fault led the draft to list diagnostic details for support."
+  },
+  {
+   "text": "Several teams are blocked.",
+   "ref": "K13",
+   "why": "Blocked teams signal urgency that points to support rather than Professional Services."
+  },
+  {
+   "text": "Can your Professional Services team look into this urgently?",
+   "ref": "K13",
+   "why": "The urgent request for Professional Services led to the redirect, since no Professional Services SLA is published."
+  }
+ ],
+ "raw": "Subject: Re: TeamCity build agents disconnecting after the 2026.1 update\n\nHi Lukas,\n\nI'm sorry the disconnects are blocking your teams. A product incident like this is typically one for TeamCity support rather than Professional Services, and they can investigate it with you:\nhttps://teamcity-support.jetbrains.com\n\nTo help them start, include the following in your request:\n\n1. The exact build number you run now and the version you updated from.\n2. Server logs and logs from an affected agent, covering at least one disconnect.\n3. The times of recent disconnects, and whether all agents or only some are affected.\n4. Your setup: server and agent operating systems, and any proxy or load balancer between them.\n5. What changed along with the update, such as plugins, Java version, or network settings.\n6. That several teams are blocked, so the impact is clear from the start.\n\nPlease remove passwords, tokens, and personal data from the logs before you share them.\n\nYou can find the TeamCity support plans here:\nhttps://www.jetbrains.com/teamcity/support/\n\nOnce your agents are stable, we can help with preventive work, such as planning future upgrades or reviewing your TeamCity architecture. If that is useful, just reply to this email and we can set up a free discovery call.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F1)\nServices: none now; M1/C3 possible later (preventive work)\nFlags:\n- K13: urgent, teams blocked. This is a support case, and PS has no published SLA.\n- M1 does not fit a broken installation that needs a fix now.\n- On-Premises is assumed because Lukas restarted the server. The draft does not state it.\nConfirm before sending:\n- Whether Arvento has a TeamCity or Enterprise Support plan. If so, point Lukas to that channel and consider alerting support or the account contact directly.\n- No placeholders to fill.\nDate used: 2026-12-08",
+ "first_draft": "```\nSubject: Re: TeamCity build agents disconnecting after the 2026.1 update\n\nHi Lukas,\n\nI'm sorry the disconnects are blocking your teams. Professional Services does not handle product incidents, so the fastest route is TeamCity support, who can investigate this with you:\nhttps://teamcity-support.jetbrains.com\n\nTo help them start, include the following in your request:\n\n1. The exact build number you run now and the version you updated from.\n2. Server logs and logs from an affected agent, covering at least one disconnect.\n3. The times of recent disconnects, and whether all agents or only some are affected.\n4. Your setup: server and agent operating systems, and any proxy or load balancer between them.\n5. What changed along with the update, such as plugins, Java version, or network settings.\n6. That several teams are blocked, so the impact is clear from the start.\n\nPlease remove passwords, tokens, and personal data from the logs before you share them.\n\nYou can find the TeamCity support plans here:\nhttps://www.jetbrains.com/teamcity/support/\n\nOnce your agents are stable, we can help with preventive work, such as planning future upgrades or reviewing your TeamCity architecture. If that is useful, just reply to this email and we can set up a free discovery call.\n\nBest regards,\n\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: Not PS (F1)\nServices: none now; M1/C3 possible later (preventive work)\nFlags:\n- K13: urgent, teams blocked. This is a support case, and PS has no published SLA.\n- M1 does not fit a broken installation that needs a fix now.\n- On-Premises is assumed because Lukas restarted the server. The draft does not state it.\nConfirm before sending:\n- Whether Arvento has a TeamCity or Enterprise Support plan. If so, point Lukas to that channel and consider alerting support or the account contact directly.\n- No placeholders to fill.\nDate used: 2026-12-08\n```",
+ "review": {
+  "changes": [
+   {
+    "before": "Professional Services does not handle product incidents, so the fastest route is TeamCity support, who can investigate this with you:",
+    "after": "A product incident like this is typically one for TeamCity support rather than Professional Services, and they can investigate it with you:",
+    "reason": "No source supports a blanket exclusion or a \"fastest route\" claim, and the softer wording fits the tone rules for limits."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s3",
+  "created": "2026-12-08T13:42:13",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 56,
+  "review_changes": 1,
+  "claims": {
+   "verified": 0,
+   "policy": 1,
+   "judgment": 14,
+   "confirm": 0,
+   "unverified": 0
+  }
+ }
+}

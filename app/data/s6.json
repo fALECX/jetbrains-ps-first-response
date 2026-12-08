@@ -1,0 +1,235 @@
+{
+ "subject": "Re: External review of your development process and SDLC",
+ "body": "Hello Daniel,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear picture of how your engineering department has grown. A general SDLC audit is not one of our published services, so our specialists will check what we can do for your situation.\n\nTwo published offerings relate to what you describe:\n\n1. Integration consulting covers JetBrains tools such as YouTrack and TeamCity, and could address how your teams connect planning, builds and releases:\nhttps://resources.jetbrains.com/storage/products/professional-services/PS-EDU-IDEA.pdf\n\n2. Productivity with IntelliJ IDEA is a private, 6-hour online workshop that can help your teams standardize IDE practices. It does not replace a process review:\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nThe workshop is designed for 16 participants, requires IntelliJ IDEA Ultimate, and is typically scheduled within 8 weeks of a request.\n\nTo prepare, could you tell us:\n\n1. Where do releases slow down most today (planning, review, testing, build or deployment)?\n2. How do your teams use YouTrack and TeamCity, and how much does this differ between them?\n3. What outcome do you want, for example a written assessment, a target SDLC, or hands-on help introducing it?\n4. Do any regulatory or security requirements affect your release process or an external review?\n5. What timeline do you have in mind?\n\nWe would be glad to set up a free discovery call with our specialists to discuss your current process, your goals and which parts we can support: [booking link]\n\nAfter your reply, we will come back to you on what we can offer. There is no need to send source code or personal data.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS (off-catalog JetBrains topic, F6)\nServices: E1, integration consulting (E1 additional service)\nFlags:\n- F6: A general SDLC audit is not a published service. Decide whether PS can scope it before or during the call.\n- K9: Health sector, so expect a vendor risk review.\n- K8: Patient data may be in scope. A DPA is needed before any personal data is shared.\n- K5/R7: If all 90 attend the workshop, that is 6 groups. The actual number of IDEA users is unknown.\n- K6/R8: IntelliJ IDEA edition is not stated.\n\nConfirm before sending:\n- [booking link]\n- Whether PS can offer a process audit or SDLC recommendations\n- Scope and availability of integration consulting (it appears only as an additional service, with a PDF link and no page of its own)\n\nDate used: 2026-12-08",
+ "type": "PS (off-catalog JetBrains topic, F6)",
+ "claims": [
+  {
+   "text": "A general SDLC audit is not one of our published services",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The catalog classes a general SDLC audit as off-catalog, but no source snapshot states this.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "so our specialists will check what we can do for your situation.",
+   "ref": "F6",
+   "tag": "C",
+   "source": null,
+   "source_quote": null,
+   "why": "Whether anything can be offered is open, and F6 says specialists check it.",
+   "status": "confirm",
+   "quote_found": false
+  },
+  {
+   "text": "Two published offerings relate to what you describe:",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Relevance to the customer's need is a judgment, and integration consulting is listed only as an additional service to the IDEA training.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Integration consulting covers JetBrains tools such as YouTrack and TeamCity",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The sources describe connecting IntelliJ IDEA with these tools, and the draft drops that limit, which suggests broader YouTrack and TeamCity consulting.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "and could address how your teams connect planning, builds and releases:",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Applying integration consulting to planning, build and release flow is an inference.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://resources.jetbrains.com/storage/products/professional-services/PS-EDU-IDEA.pdf",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Integration consulting : learn how to get the most out of the JetBrains ecosystem",
+   "why": "The link is the published IDEA training description, where integration consulting appears only under Additional Services.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Productivity with IntelliJ IDEA is a private, 6-hour online workshop",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Single-day, online, 6-hour workshop for up to 16 participants.",
+   "why": "The format is published, and the same page also calls it a private service.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "that can help your teams standardize IDE practices.",
+   "ref": "E1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The expected benefit for this customer's teams is a judgment based on the published target audience.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "It does not replace a process review:",
+   "ref": "E1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This limitation is a reasonable inference from the workshop scope and is not stated in the sources.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-edu-idea/",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Unlock the full IDE potential with our instructor-led training.",
+   "why": "This is the published page for the IntelliJ IDEA workshop.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "The workshop is designed for 16 participants",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Group size : designed for up to 16 participants.",
+   "why": "The group size is published, though the draft omits \"up to\" and the options for larger groups.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "requires IntelliJ IDEA Ultimate",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "IntelliJ IDEA Ultimate installed with a configured Java SDK and Git.",
+   "why": "Ultimate is a published prerequisite.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "and is typically scheduled within 8 weeks of a request.",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Lead time : trainings are typically scheduled within 8 weeks of request.",
+   "why": "The lead time matches the published wording.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "We would be glad to set up a free discovery call with our specialists to discuss your current process, your goals and which parts we can support: [booking link]",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "The free discovery call is assignment policy, and the booking link is still a placeholder.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "After your reply, we will come back to you on what we can offer.",
+   "ref": "F6",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This follow-up commitment is a process judgment with no published basis.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "There is no need to send source code or personal data.",
+   "ref": "K11",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "K11 gives this wording for the call in NDA cases, and applying it here is a judgment.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "Our engineering department has grown from 20 to 90 people in two years",
+   "ref": "K5",
+   "why": "The department size makes the workshop's 16-participant design relevant."
+  },
+  {
+   "text": "Releases are slow",
+   "ref": "F6",
+   "why": "It led to the question about where releases slow down and the mention of build and release workflows."
+  },
+  {
+   "text": "every team works differently",
+   "ref": "E1",
+   "why": "It led to proposing the workshop to standardize IDE practices and asking how tool use differs between teams."
+  },
+  {
+   "text": "external audit of our development process and recommendations on how to set up our SDLC",
+   "ref": "F6",
+   "why": "This off-catalog request led to deferring to specialists and offering a discovery call."
+  },
+  {
+   "text": "We use IntelliJ IDEA, YouTrack and TeamCity.",
+   "ref": "E1",
+   "why": "The tool list led to proposing the IDEA workshop and integration consulting."
+  },
+  {
+   "text": "Is this something you do?",
+   "ref": "F6",
+   "why": "The direct question led to stating that a general SDLC audit is not a published service."
+  },
+  {
+   "text": "Fernway Health",
+   "ref": "K9",
+   "why": "A health-sector customer led to the regulatory question and the note not to send personal data."
+  }
+ ],
+ "raw": "Subject: Re: External review of your development process and SDLC\n\nHello Daniel,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear picture of how your engineering department has grown. A general SDLC audit is not one of our published services, so our specialists will check what we can do for your situation.\n\nTwo published offerings relate to what you describe:\n\n1. Integration consulting covers JetBrains tools such as YouTrack and TeamCity, and could address how your teams connect planning, builds and releases:\nhttps://resources.jetbrains.com/storage/products/professional-services/PS-EDU-IDEA.pdf\n\n2. Productivity with IntelliJ IDEA is a private, 6-hour online workshop that can help your teams standardize IDE practices. It does not replace a process review:\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nThe workshop is designed for 16 participants, requires IntelliJ IDEA Ultimate, and is typically scheduled within 8 weeks of a request.\n\nTo prepare, could you tell us:\n\n1. Where do releases slow down most today (planning, review, testing, build or deployment)?\n2. How do your teams use YouTrack and TeamCity, and how much does this differ between them?\n3. What outcome do you want, for example a written assessment, a target SDLC, or hands-on help introducing it?\n4. Do any regulatory or security requirements affect your release process or an external review?\n5. What timeline do you have in mind?\n\nWe would be glad to set up a free discovery call with our specialists to discuss your current process, your goals and which parts we can support: [booking link]\n\nAfter your reply, we will come back to you on what we can offer. There is no need to send source code or personal data.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS (off-catalog JetBrains topic, F6)\nServices: E1, integration consulting (E1 additional service)\nFlags:\n- F6: A general SDLC audit is not a published service. Decide whether PS can scope it before or during the call.\n- K9: Health sector, so expect a vendor risk review.\n- K8: Patient data may be in scope. A DPA is needed before any personal data is shared.\n- K5/R7: If all 90 attend the workshop, that is 6 groups. The actual number of IDEA users is unknown.\n- K6/R8: IntelliJ IDEA edition is not stated.\n\nConfirm before sending:\n- `[booking link]`\n- Whether PS can offer a process audit or SDLC recommendations\n- Scope and availability of integration consulting (it appears only as an additional service, with a PDF link and no page of its own)\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: External review of your development process and SDLC\n\nHello Daniel,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear picture of how your engineering department has grown. A general SDLC audit is not one of our published services, so our specialists will check what we can do for your situation.\n\nTwo published offerings relate to what you describe:\n\n1. Integration consulting covers JetBrains tools such as YouTrack and TeamCity, and could address how your teams connect planning, builds and releases:\nhttps://resources.jetbrains.com/storage/products/professional-services/PS-EDU-IDEA.pdf\n\n2. Productivity with IntelliJ IDEA is a private, 6-hour online workshop that can help your teams standardize IDE practices. It does not replace a process review:\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nThe workshop is taught in English, designed for 16 participants, requires IntelliJ IDEA Ultimate, and is typically scheduled within 8 weeks of a request.\n\nTo prepare, could you tell us:\n\n1. Where do releases slow down most today (planning, review, testing, build or deployment)?\n2. How do your teams use YouTrack and TeamCity, and how much does this differ between them?\n3. What outcome do you want, for example a written assessment, a target SDLC, or hands-on help introducing it?\n4. Do any regulatory or security requirements affect your release process or an external review?\n5. What timeline do you have in mind?\n\nWe would be glad to set up a free discovery call with our specialists to discuss your current process, your goals and which parts we can support: [booking link]\n\nAfter your reply, we will come back to you on what we can offer. There is no need to send source code or personal data.\n\nKind regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS (off-catalog JetBrains topic, F6)\nServices: E1, integration consulting (E1 additional service)\nFlags:\n- F6: A general SDLC audit is not a published service. Decide whether PS can scope it before or during the call.\n- K9: Health sector, so expect a vendor risk review.\n- K8: Patient data may be in scope. A DPA is needed before any personal data is shared.\n- K5/R7: If all 90 attend the workshop, that is 6 groups. The actual number of IDEA users is unknown.\n- K6/R8: IntelliJ IDEA edition is not stated.\n\nConfirm before sending:\n- `[booking link]`\n- Whether PS can offer a process audit or SDLC recommendations\n- Scope and availability of integration consulting (it appears only as an additional service, with a PDF link and no page of its own)\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "The workshop is taught in English, designed for 16 participants, requires IntelliJ IDEA Ultimate, and is typically scheduled within 8 weeks of a request.",
+    "after": "The workshop is designed for 16 participants, requires IntelliJ IDEA Ultimate, and is typically scheduled within 8 weeks of a request.",
+    "reason": "The skill allows at most three constraints for a single-topic request, and the delivery language matters least to a customer writing in English."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s6",
+  "created": "2026-12-08T13:44:28",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 93,
+  "review_changes": 1,
+  "claims": {
+   "verified": 6,
+   "policy": 1,
+   "judgment": 8,
+   "confirm": 1,
+   "unverified": 0
+  }
+ }
+}

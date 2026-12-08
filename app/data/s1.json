@@ -1,0 +1,305 @@
+{
+ "subject": "Re: Quote for Productivity with IntelliJ IDEA workshop",
+ "body": "Hi Sanne,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear details on your backend team.\n\nYes, we can prepare a quote for this. Productivity with IntelliJ IDEA (PS-EDU-IDEA) is a private, instructor-led, 6-hour online workshop at a fixed price, and your 14 participants fit within one group of up to 16. It includes demos, hands-on exercises, and live Q&A, and covers navigation, refactoring, testing, inspections, and AI-assisted features, matching the agenda you have read.\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nWorkshops are typically scheduled within 8 weeks of request, and we will check availability for the second half of February.\n\nThe next steps are our quote, then your PO based on it. The agreement is in place once we accept the order. Invoices are due within 30 days, and prices exclude taxes.\n\nGood to know for preparation:\n1. The workshop is held in English.\n2. Participants need IntelliJ IDEA Ultimate with a Java SDK and Git, the example repository downloaded in advance, and permission to install software if needed during the training.\n3. JetBrains may record workshops for replay.\n\nFor the quote and scheduling, could you send us:\n1. The legal company name, billing address, and billing contact?\n2. Your team's time zone and preferred video platform?\n3. Whether all 14 participants have IntelliJ IDEA Ultimate licenses?\n\nIf it helps, we are also happy to offer a free call with our PS specialists to go over scheduling and setup: [booking link]. It is optional.\n\nOnce we have your details, we will prepare the quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services",
+ "note": "Type: PS\nServices: E1\nFlags:\n- K17: Customer has decided, so the call is optional.\n- K1: 8 weeks from today is 2027-02-02, so 15–28 February 2027 looks feasible if the PO arrives promptly. Holidays may slow this, and no date is promised.\n- K5/K6: 14 participants fit one group. Ultimate licenses are not yet confirmed.\n- K15: The recording clause is disclosed. Check whether Brightline has any objection.\n- A quote is non-binding unless marked binding and is valid for 45 business days. Mark it as intended.\n\nConfirm before sending:\n- [booking link]\n- Trainer availability for 15–28 February 2027\n- Accepted payment method and PO process (not published)\n- Which video platforms we support\n\nDate used: 2026-12-08",
+ "type": "PS",
+ "claims": [
+  {
+   "text": "Yes, we can prepare a quote for this.",
+   "ref": "K17",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "Committing to a quote is a judgment that this standard, already-decided request can be quoted without further scoping.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Productivity with IntelliJ IDEA (PS-EDU-IDEA) is a private, instructor-led",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Private service: closed-group format, dedicated training for your developers only,",
+   "why": "The service description publishes a private, closed-group, instructor-led training.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "6-hour online workshop at a fixed price",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Pricing model : fixed price for a 6-hour online workshop.",
+   "why": "Duration, online delivery and fixed pricing are published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "your 14 participants fit within one group of up to 16.",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Group size : designed for up to 16 participants.",
+   "why": "The published group size covers 14 participants.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "It includes demos, hands-on exercises, and live Q&A",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Interactive sessions with demos and exercises — your team can ask questions and get immediate answers.",
+   "why": "The workshop page publishes demos, exercises and live questions and answers.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "covers navigation, refactoring, testing, inspections, and AI-assisted features",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "developers save time on search and navigation, testing,",
+   "why": "S6 mentions all these topics, although in several places, so the quote shows only part of the list.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "matching the agenda you have read.",
+   "ref": "E1",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The draft assumes that the description the customer read is the current one with these topics.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "https://lp.jetbrains.com/ps-edu-idea/",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S4",
+   "source_quote": "Single-day, online, 6-hour workshop for up to 16 participants.",
+   "why": "This is the published page for the requested workshop and an allowed catalog link.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Workshops are typically scheduled within 8 weeks of request",
+   "ref": "2.3",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Lead time : trainings are typically scheduled within 8 weeks of request.",
+   "why": "The typical lead time is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "we will check availability for the second half of February.",
+   "ref": "0",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This is a process commitment that follows the rule against promising a date.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "The next steps are our quote, then your PO based on it.",
+   "ref": "2.1",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "Price, in line with a Quote previously issued by JetBrains.",
+   "why": "The Terms require an Order to follow a previously issued Quote.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "The agreement is in place once we accept the order.",
+   "ref": "2.1",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "JetBrains accepts an Order submitted by the Customer based on a Quote.",
+   "why": "The Terms state that accepting an Order based on a Quote forms the Agreement.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Invoices are due within 30 days",
+   "ref": "2.1",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "The Customer shall pay all invoices within thirty (30) days of the invoice date (NET 30).",
+   "why": "NET 30 payment is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "prices exclude taxes.",
+   "ref": "2.1",
+   "tag": "P",
+   "source": "S5",
+   "source_quote": "The Price excludes any sales tax, use tax, value-added tax (VAT), goods and services tax (GST),",
+   "why": "Tax exclusion is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "The workshop is held in English.",
+   "ref": "2.4",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Language : the language of instruction is English.",
+   "why": "The delivery language is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "Participants need IntelliJ IDEA Ultimate with a Java SDK and Git",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "IntelliJ IDEA Ultimate installed with a configured Java SDK and Git.",
+   "why": "This is a published prerequisite.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "the example repository downloaded in advance",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Access to the example project repository, which will be shared in advance for download.",
+   "why": "Advance download of the example repository is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "permission to install software if needed during the training.",
+   "ref": "E1",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Permission to install software on participant’s laptops if required during the training.",
+   "why": "This is a published prerequisite.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "JetBrains may record workshops for replay.",
+   "ref": "2.5",
+   "tag": "P",
+   "source": "S6",
+   "source_quote": "Replay anytime : workshops may be recorded so your developers can revisit key",
+   "why": "Possible recording for replay is published.",
+   "status": "verified",
+   "quote_found": true
+  },
+  {
+   "text": "we are also happy to offer a free call with our PS specialists to go over scheduling and setup: [booking link].",
+   "ref": "2.6",
+   "tag": "A",
+   "source": null,
+   "source_quote": null,
+   "why": "Offering a free discovery call is assignment policy.",
+   "status": "policy",
+   "quote_found": false
+  },
+  {
+   "text": "It is optional.",
+   "ref": "K17",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "The call is not made a condition because the customer has already decided.",
+   "status": "judgment",
+   "quote_found": false
+  },
+  {
+   "text": "Once we have your details, we will prepare the quote.",
+   "ref": "K17",
+   "tag": "I",
+   "source": null,
+   "source_quote": null,
+   "why": "This process promise assumes the requested details are enough to quote.",
+   "status": "judgment",
+   "quote_found": false
+  }
+ ],
+ "triggers": [
+  {
+   "text": "book the Productivity with IntelliJ IDEA workshop",
+   "ref": "E1",
+   "why": "It selects the PS-EDU-IDEA service."
+  },
+  {
+   "text": "We have read the service description and the agenda works for us as it is.",
+   "ref": "K17",
+   "why": "The draft goes straight to a quote, skips customization and keeps the call optional."
+  },
+  {
+   "text": "There will be 14 participants",
+   "ref": "K5",
+   "why": "The group fits within one workshop of up to 16."
+  },
+  {
+   "text": "online",
+   "ref": "2.2",
+   "why": "Remote delivery is the default, so on-site costs and lead time are not raised."
+  },
+  {
+   "text": "any date in the second half of February",
+   "ref": "K1",
+   "why": "It prompts the lead time statement and the availability check."
+  },
+  {
+   "text": "Could you send us a quote and the next steps for payment?",
+   "ref": "2.1",
+   "why": "It prompts the order process, payment terms, tax note and billing questions."
+  },
+  {
+   "text": "We’ll issue a PO as soon as we have the quote.",
+   "ref": "2.1",
+   "why": "It prompts the explanation that an accepted order based on the quote forms the agreement."
+  }
+ ],
+ "raw": "Subject: Re: Quote for Productivity with IntelliJ IDEA workshop\n\nHi Sanne,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear details on your backend team.\n\nYes, we can prepare a quote for this. Productivity with IntelliJ IDEA (PS-EDU-IDEA) is a private, instructor-led, 6-hour online workshop at a fixed price, and your 14 participants fit within one group of up to 16. It includes demos, hands-on exercises, and live Q&A, and covers navigation, refactoring, testing, inspections, and AI-assisted features, matching the agenda you have read.\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nWorkshops are typically scheduled within 8 weeks of request, and we will check availability for the second half of February.\n\nThe next steps are our quote, then your PO based on it. The agreement is in place once we accept the order. Invoices are due within 30 days, and prices exclude taxes.\n\nGood to know for preparation:\n1. The workshop is held in English.\n2. Participants need IntelliJ IDEA Ultimate with a Java SDK and Git, the example repository downloaded in advance, and permission to install software if needed during the training.\n3. JetBrains may record workshops for replay.\n\nFor the quote and scheduling, could you send us:\n1. The legal company name, billing address, and billing contact?\n2. Your team's time zone and preferred video platform?\n3. Whether all 14 participants have IntelliJ IDEA Ultimate licenses?\n\nIf it helps, we are also happy to offer a free call with our PS specialists to go over scheduling and setup: [booking link]. It is optional.\n\nOnce we have your details, we will prepare the quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: E1\nFlags:\n- K17: Customer has decided, so the call is optional.\n- K1: 8 weeks from today is 2027-02-02, so 15–28 February 2027 looks feasible if the PO arrives promptly. Holidays may slow this, and no date is promised.\n- K5/K6: 14 participants fit one group. Ultimate licenses are not yet confirmed.\n- K15: The recording clause is disclosed. Check whether Brightline has any objection.\n- A quote is non-binding unless marked binding and is valid for 45 business days. Mark it as intended.\n\nConfirm before sending:\n- [booking link]\n- Trainer availability for 15–28 February 2027\n- Accepted payment method and PO process (not published)\n- Which video platforms we support\n\nDate used: 2026-12-08",
+ "first_draft": "Subject: Re: Quote for Productivity with IntelliJ IDEA workshop\n\nHi Sanne,\n\nThank you for reaching out to JetBrains Professional Services, and for the clear details on your backend team.\n\nYes, we can prepare a quote for this. Productivity with IntelliJ IDEA (PS-EDU-IDEA) is a private, instructor-led, 6-hour online workshop at a fixed price, and your 14 participants fit within one group of up to 16. It covers navigation, refactoring, testing, inspections, and AI-assisted features, so your team can work through them hands-on with the agenda as it is.\nhttps://lp.jetbrains.com/ps-edu-idea/\n\nWorkshops are typically scheduled within 8 weeks of request, and we will check availability for the second half of February.\n\nThe next steps are the quote, then your PO to accept it. Invoices are due within 30 days, and prices exclude taxes.\n\nGood to know for preparation:\n1. The workshop is held in English.\n2. Participants need IntelliJ IDEA Ultimate with a Java SDK and Git, permission to install software, and the example repository downloaded in advance.\n3. JetBrains may record workshops for replay.\n\nFor the quote and scheduling, could you send us:\n1. The legal company name, billing address, and billing contact?\n2. Your team's time zone and preferred video platform?\n3. Whether all 14 participants have IntelliJ IDEA Ultimate licenses?\n\nIf it helps, we are also happy to offer a free call with our PS specialists to go over scheduling and setup: [booking link]. It is optional.\n\nOnce we have your details, we will prepare the quote.\n\nBest regards,\nSamuel Klefe\nJetBrains Professional Services\n\n---\nINTERNAL NOTE (not for the customer)\nType: PS\nServices: E1\nFlags:\n- K17: Customer has decided, so the call is optional.\n- K1: 8 weeks from today is 2027-02-02, so 15–28 February 2027 looks feasible if the PO arrives promptly. Holidays may slow this, and no date is promised.\n- K5/K6: 14 participants fit one group. Ultimate licenses are not yet confirmed.\n- K15: The recording clause is disclosed. Check whether Brightline has any objection.\n- A quote is non-binding unless marked binding and is valid for 45 business days. Mark it as intended.\n\nConfirm before sending:\n- [booking link]\n- Trainer availability for 15–28 February 2027\n- Accepted payment method and PO process (not published)\n- Which video platforms we support\n\nDate used: 2026-12-08",
+ "review": {
+  "changes": [
+   {
+    "before": "It covers navigation, refactoring, testing, inspections, and AI-assisted features, so your team can work through them hands-on with the agenda as it is.",
+    "after": "It includes demos, hands-on exercises, and live Q&A, and covers navigation, refactoring, testing, inspections, and AI-assisted features, matching the agenda you have read.",
+    "reason": "The catalog does not say every listed topic is practiced hands-on."
+   },
+   {
+    "before": "The next steps are the quote, then your PO to accept it.",
+    "after": "The next steps are our quote, then your PO based on it. The agreement is in place once we accept the order.",
+    "reason": "The agreement forms only when JetBrains accepts an order based on the quote."
+   },
+   {
+    "before": "Participants need IntelliJ IDEA Ultimate with a Java SDK and Git, permission to install software, and the example repository downloaded in advance.",
+    "after": "Participants need IntelliJ IDEA Ultimate with a Java SDK and Git, the example repository downloaded in advance, and permission to install software if needed during the training.",
+    "reason": "The audit shows the source requires install permission only if needed during the training."
+   }
+  ],
+  "error": null
+ },
+ "audit_error": null,
+ "meta": {
+  "id": "s1",
+  "created": "2026-12-08T13:42:57",
+  "model": "claude-sonnet-5-5",
+  "date_used": "2026-12-08",
+  "skill_sha": "0347d574a8f9",
+  "catalog_sha": "57c251942076",
+  "seconds": 99,
+  "review_changes": 3,
+  "claims": {
+   "verified": 16,
+   "policy": 1,
+   "judgment": 5,
+   "confirm": 0,
+   "unverified": 0
+  }
+ }
+}
